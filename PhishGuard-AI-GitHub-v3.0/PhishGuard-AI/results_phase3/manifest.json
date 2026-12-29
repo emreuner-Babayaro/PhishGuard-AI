@@ -1,0 +1,155 @@
+{
+  "protocol_version": "3.0A",
+  "scope": "exploratory; previously inspected external dataset",
+  "seed": 42,
+  "folds": 5,
+  "threshold": 0.5,
+  "classifier": {
+    "name": "random_forest",
+    "n_estimators": 100,
+    "min_samples_leaf": 2
+  },
+  "selection": "none; all four candidates reported",
+  "train_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+  "reference_manifest_sha256": "55f1ca97a357d0950f5e0db32ef3e97c52be94a2fe8658e6fdc45974c8b6fce0",
+  "external_sha256": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+  "validation": {
+    "raw_rows": 235795,
+    "dropped_missing_or_empty": 0,
+    "conflicting_label_rows": 2,
+    "duplicate_rows_removed": 897,
+    "clean_rows": 234896,
+    "rows_without_hostname": 0,
+    "phishing": 100047,
+    "legitimate": 134849
+  },
+  "external_validation": {
+    "physical_nonblank_lines": 95977,
+    "blank_lines": 4,
+    "malformed_lines": 65,
+    "invalid_label_lines": 0,
+    "empty_or_control_url_lines": 2,
+    "valid_input_rows": 95910,
+    "by_class": {
+      "0": {
+        "valid": 48009,
+        "explicit_scheme": 0,
+        "excluded_empty_or_control": 0
+      },
+      "1": {
+        "valid": 47901,
+        "explicit_scheme": 0,
+        "excluded_empty_or_control": 2
+      }
+    },
+    "zip_sha256": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+    "csv_sha256": "f7229c4f5f105a74f5b72df71ed8154f9fca10b6535b488192434fd988c848d3",
+    "encoding": "latin-1",
+    "record_rule": "one nonblank LF-delimited physical line per candidate",
+    "unparseable_or_implausible_by_class": {
+      "0": 0,
+      "1": 5
+    },
+    "conflicting_label_rows": 0,
+    "duplicates_removed": 103,
+    "clean_rows": 95802
+  },
+  "overlap": {
+    "external_rows": 95802,
+    "domain_disjoint_rows": 81701,
+    "shared_domain_rows": 14101,
+    "shared_canonical_rows": 0,
+    "shared_loose_rows": 0
+  },
+  "feature_columns": {
+    "full_original": [
+      "host_length",
+      "host_dots",
+      "host_hyphens",
+      "host_digit_ratio",
+      "subdomains",
+      "host_entropy",
+      "is_ip",
+      "punycode",
+      "url_length",
+      "path_length",
+      "path_depth",
+      "query_length",
+      "params",
+      "digits",
+      "percent",
+      "has_at",
+      "has_port",
+      "is_https"
+    ],
+    "normalized_full": [
+      "host_length",
+      "host_dots",
+      "host_hyphens",
+      "host_digit_ratio",
+      "subdomains",
+      "host_entropy",
+      "is_ip",
+      "punycode",
+      "content_length",
+      "path_length",
+      "path_depth",
+      "query_length",
+      "params",
+      "digits",
+      "percent",
+      "has_at",
+      "has_port"
+    ],
+    "host_original": [
+      "host_length",
+      "host_dots",
+      "host_hyphens",
+      "host_digit_ratio",
+      "subdomains",
+      "host_entropy",
+      "is_ip",
+      "punycode"
+    ],
+    "host_lexical": [
+      "host_length",
+      "host_dots",
+      "host_hyphens",
+      "host_digit_ratio",
+      "subdomains",
+      "host_entropy",
+      "is_ip",
+      "punycode",
+      "host_alnum_ratio",
+      "host_alpha_ratio",
+      "host_unique_ratio",
+      "host_longest_digit_run",
+      "host_longest_alpha_run",
+      "host_label_count",
+      "host_max_label_length",
+      "host_mean_label_length",
+      "host_underscore_count"
+    ]
+  },
+  "model_sha256": {
+    "full_original": "e1032617810ebe5c8fc3620cacb55016d262d97bb188dfedccad03432b754c75",
+    "normalized_full": "de74408da6ee41fdc160f1ff54768f187debb06bb76884167e99b4789b56913d",
+    "host_original": "2ed3036277f2be8ef46e69f920c599b2944acd9351a54526ef13c038799bbf05",
+    "host_lexical": "db66b9f4dc36d6164aba74add4f8e236a71178a815ad90ba9684fd6f0724f108"
+  },
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4",
+  "tldextract": "5.4.0",
+  "protocol_sha256": "e110276c927dcf84315ab432a0cb7c3bdc285213f806b5241de04da8e1e78c6a",
+  "code_sha256": {
+    "phase3.py": "bfe71d030fd14b11e5415ed06c0f32a764a5b525dba84bcb39bc83aea295c0db",
+    "phase3_features.py": "c5f941d56308708fbb2b8379de4b6646ce1a3b8caaaf59f93f2266405b240ae8",
+    "features.py": "e79cc8da4deea028b790c5da553b1c6dd55211d85c6a2b8d1c6ab7a1e9ffcab0",
+    "data.py": "d57bf485b6c9dfadca9b1df5daaa2967b2bbaf355e007615a99dd38f8c47e18f",
+    "experiment.py": "14c9caca315972d5e7701db68b366e4aab1efb7691711fa7b58fdfb613c935c3",
+    "phishstorm.py": "f4b0dc84124841a91543fefdc7212ed688f7e53eb9ef7ede031c0bceb0313c72",
+    "phishstorm_input.py": "0a755ac2e33f6715d35e02d5a66e1dc08980594d3e8fe3fa85aa32482bd0c2ca"
+  }
+}

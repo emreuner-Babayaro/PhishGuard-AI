@@ -1,0 +1,48 @@
+{
+  "physical_nonblank_lines": 95977,
+  "blank_lines": 4,
+  "malformed_lines": 65,
+  "invalid_label_lines": 0,
+  "empty_or_control_url_lines": 2,
+  "valid_input_rows": 95910,
+  "by_class": {
+    "0": {
+      "valid": 48009,
+      "explicit_scheme": 0,
+      "excluded_empty_or_control": 0
+    },
+    "1": {
+      "valid": 47901,
+      "explicit_scheme": 0,
+      "excluded_empty_or_control": 2
+    }
+  },
+  "zip_sha256": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+  "csv_sha256": "f7229c4f5f105a74f5b72df71ed8154f9fca10b6535b488192434fd988c848d3",
+  "encoding": "latin-1",
+  "record_rule": "one nonblank LF-delimited physical line per candidate",
+  "unparseable_or_implausible_by_class": {
+    "0": 0,
+    "1": 5
+  },
+  "conflicting_label_rows": 0,
+  "duplicates_removed": 103,
+  "clean_rows": 95802,
+  "overlap": {
+    "same_canonical_url": 0,
+    "same_loose_url": 0,
+    "rows_with_training_domain": 14101
+  },
+  "protocol": "phishstorm-external-1.1",
+  "dataset": "PhishStorm",
+  "representation": "as recorded; scheme absent; no scheme inferred",
+  "threshold": 0.5,
+  "model": "random_forest",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.6",
+  "sha256": {
+    "phishstorm_zip": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+    "train": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+    "model": "3388454d00f286151bb9ae2b5b6d4f2e852382b29c41ce5c34008b5287b0e834"
+  }
+}
