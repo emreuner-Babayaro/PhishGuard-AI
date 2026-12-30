@@ -1,0 +1,13 @@
+Act as a critical methodological reviewer of PhishGuard AI Phase 9. We
+have not run any model inference on PhreshPhish. Review the attached
+PROTOCOL_PHASE9.md and official dataset release information. Check the
+common collection-date cutoffs, class label mapping, released split
+reuse (explicitly not the official benchmark), range-only column
+projection, forward-only de-duplication and domain/key isolation; consider
+source/feed and class-collection confounding, overlap between future
+test domains, validity of joint domain bootstrap, and the minimum
+coverage gates. Do not suggest selecting configurations or date cutoffs
+after seeing test outcomes. Identify any necessary pre-inference
+amendments and cite the source for any empirical claim. Do not fabricate
+results or assume independent data sources. Return concise concrete
+recommendations and explain which limitations are unavoidable.

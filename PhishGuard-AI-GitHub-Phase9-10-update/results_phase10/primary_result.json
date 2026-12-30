@@ -1,0 +1,71 @@
+{
+  "representation": "host_lexical",
+  "primary_policy": "calibrated_cap",
+  "seeds": [
+    42,
+    7,
+    19,
+    73,
+    101,
+    137,
+    211,
+    307,
+    401,
+    509
+  ],
+  "seed_42_replay_verified": true,
+  "target_fpr": 0.05,
+  "periods": {
+    "early_test": {
+      "cap_met_seeds": 0,
+      "fpr": {
+        "period": "early_test",
+        "policy": "calibrated_cap",
+        "metric": "fpr",
+        "seeds": 10,
+        "mean": 0.055151716011194576,
+        "sample_sd": 0.0009652753083954379,
+        "minimum": 0.05383708940933864,
+        "median": 0.05503387833259685,
+        "maximum": 0.05726174694358521
+      },
+      "recall": {
+        "period": "early_test",
+        "policy": "calibrated_cap",
+        "metric": "recall",
+        "seeds": 10,
+        "mean": 0.4634020070210275,
+        "sample_sd": 0.002334257524178643,
+        "minimum": 0.4571823694195241,
+        "median": 0.46367150101060245,
+        "maximum": 0.465905464345236
+      }
+    },
+    "late_test": {
+      "cap_met_seeds": 0,
+      "fpr": {
+        "period": "late_test",
+        "policy": "calibrated_cap",
+        "metric": "fpr",
+        "seeds": 10,
+        "mean": 0.05439558885904142,
+        "sample_sd": 0.0010438986437625198,
+        "minimum": 0.053018521136717095,
+        "median": 0.054149582920967054,
+        "maximum": 0.056439983034073236
+      },
+      "recall": {
+        "period": "late_test",
+        "policy": "calibrated_cap",
+        "metric": "recall",
+        "seeds": 10,
+        "mean": 0.4745517911598136,
+        "sample_sd": 0.00426992312157511,
+        "minimum": 0.4694380215140243,
+        "median": 0.47391173218055693,
+        "maximum": 0.48391474816527597
+      }
+    }
+  },
+  "interpretation": "Descriptive variation across fixed seeds conditional on previously scored cohorts; not confidence intervals, new independent validation, or a deployment guarantee."
+}

@@ -1,0 +1,5 @@
+representation,policy,threshold,fit_rows,calibration_rows
+normalized_full,fixed_0_5,0.5,250892,20541
+normalized_full,calibrated_cap,0.6285367038516889,250892,20541
+host_lexical,fixed_0_5,0.5,250892,20541
+host_lexical,calibrated_cap,0.6141367461205752,250892,20541

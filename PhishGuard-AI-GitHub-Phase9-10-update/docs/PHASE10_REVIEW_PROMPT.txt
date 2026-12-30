@@ -1,0 +1,12 @@
+You are reviewing PhishGuard AI, an independent defensive cybersecurity research
+prototype. Read PROTOCOL_PHASE10.md and optionally phase10.py plus test_phase10.py.
+Do not run experiments or change the existing Phase 9 data, results, or code.
+Review whether the fixed-seed sensitivity design isolates model random_state,
+preserves the originally audited fit/calibration/test cohorts, avoids post-test
+selection, verifies seed 42 properly, and keeps individual scores/URLs private.
+Check for implementation bugs, leakage, incorrect aggregation, misleading
+interpretation of seed SD/ranges, and Windows resource issues.
+Return findings ranked by severity, suggested pre-run changes, and whether the
+protocol is ready for a local run. Explicitly distinguish descriptive seed
+variation from confidence intervals and independent external validation.
+Do not invent results. Do not propose attacker-oriented evasion examples.

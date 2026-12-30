@@ -1,0 +1,2 @@
+start_inclusive,end_exclusive,raw_rows,valid_rows,valid_benign_rows,valid_phishing_rows,use
+2024-11-01,2025-05-01,64259,64259,0,64259,"exclusion reference only; not fit, calibration, or test"
