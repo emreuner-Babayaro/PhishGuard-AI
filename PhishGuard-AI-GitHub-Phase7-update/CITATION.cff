@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research archive, please cite it as a software/research artifact and cite the original data sources."
+title: "PhishGuard AI: Cross-dataset reliability of lexical phishing URL detection"
+type: software
+authors:
+  - family-names: Uner
+    given-names: Emre
+version: "7.0"
+date-released: 2026-12-30

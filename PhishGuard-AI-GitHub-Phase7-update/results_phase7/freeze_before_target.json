@@ -1,0 +1,85 @@
+{
+  "protocol": "7.0",
+  "primary_representation": "host_lexical",
+  "primary_policy": "worst_source_cap",
+  "representations": {
+    "normalized_full": {
+      "representation": "normalized_full",
+      "thresholds": {
+        "fixed_0_5": 0.5,
+        "pooled_cap": 0.6272710061370828,
+        "worst_source_cap": 0.7395606210982615
+      },
+      "individual_caps": {
+        "phishstorm": 0.7395606210982615,
+        "phiusiil": 0.4500409507255057,
+        "urlphish": 0.6647931407446037
+      },
+      "source_fit_rows": 344319,
+      "source_calibration_rows": 90612,
+      "features": [
+        "host_length",
+        "host_dots",
+        "host_hyphens",
+        "host_digit_ratio",
+        "subdomains",
+        "host_entropy",
+        "is_ip",
+        "punycode",
+        "content_length",
+        "path_length",
+        "path_depth",
+        "query_length",
+        "params",
+        "digits",
+        "percent",
+        "has_at",
+        "has_port"
+      ],
+      "model_sha256": "6b131b3b2519f6e2a9ac7da00474c69fca7e252f777d9b8ca883b8173adba8db",
+      "primary_policy": null,
+      "target_predictions_run": false,
+      "threshold_record_sha256": "6ba61bb05f38bafb95c6d43d051bd89e69fd3898600b126d6570d26dd295ccf9"
+    },
+    "host_lexical": {
+      "representation": "host_lexical",
+      "thresholds": {
+        "fixed_0_5": 0.5,
+        "pooled_cap": 0.7107028329198904,
+        "worst_source_cap": 0.7461276760369293
+      },
+      "individual_caps": {
+        "phishstorm": 0.7461276760369293,
+        "phiusiil": 0.6255348905983483,
+        "urlphish": 0.7370975459168762
+      },
+      "source_fit_rows": 344319,
+      "source_calibration_rows": 90612,
+      "features": [
+        "host_length",
+        "host_dots",
+        "host_hyphens",
+        "host_digit_ratio",
+        "subdomains",
+        "host_entropy",
+        "is_ip",
+        "punycode",
+        "host_alnum_ratio",
+        "host_alpha_ratio",
+        "host_unique_ratio",
+        "host_longest_digit_run",
+        "host_longest_alpha_run",
+        "host_label_count",
+        "host_max_label_length",
+        "host_mean_label_length",
+        "host_underscore_count"
+      ],
+      "model_sha256": "fe03cd7bece937739b65b3b2534bf742892aa71da79302199ab8026a978f748c",
+      "primary_policy": "worst_source_cap",
+      "target_predictions_run": false,
+      "threshold_record_sha256": "2dbff93142517d36a914e40231b88f81db242d40677b135fb5e4ae61866baff7"
+    }
+  },
+  "models_frozen": 2,
+  "target_predictions_run": false
+}

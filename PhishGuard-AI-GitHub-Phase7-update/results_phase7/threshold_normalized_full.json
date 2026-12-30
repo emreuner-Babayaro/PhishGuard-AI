@@ -1,0 +1,37 @@
+{
+  "representation": "normalized_full",
+  "thresholds": {
+    "fixed_0_5": 0.5,
+    "pooled_cap": 0.6272710061370828,
+    "worst_source_cap": 0.7395606210982615
+  },
+  "individual_caps": {
+    "phishstorm": 0.7395606210982615,
+    "phiusiil": 0.4500409507255057,
+    "urlphish": 0.6647931407446037
+  },
+  "source_fit_rows": 344319,
+  "source_calibration_rows": 90612,
+  "features": [
+    "host_length",
+    "host_dots",
+    "host_hyphens",
+    "host_digit_ratio",
+    "subdomains",
+    "host_entropy",
+    "is_ip",
+    "punycode",
+    "content_length",
+    "path_length",
+    "path_depth",
+    "query_length",
+    "params",
+    "digits",
+    "percent",
+    "has_at",
+    "has_port"
+  ],
+  "model_sha256": "6b131b3b2519f6e2a9ac7da00474c69fca7e252f777d9b8ca883b8173adba8db",
+  "primary_policy": null,
+  "target_predictions_run": false
+}

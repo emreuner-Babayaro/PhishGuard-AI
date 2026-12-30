@@ -1,0 +1,31 @@
+{
+  "primary_representation": "host_lexical",
+  "primary_policy": "worst_source_cap",
+  "subset": "primary_test",
+  "target_fpr_cap": 0.05,
+  "external_fpr_cap_met": false,
+  "primary": {
+    "threshold": 0.7461276760369293,
+    "recall": 0.6041757665763956,
+    "fpr": 0.2637376647882296,
+    "f1": 0.5877329027597782,
+    "roc_auc": 0.7159298978785164,
+    "false_positives": 10343,
+    "false_negatives": 9062,
+    "true_positives": 13832,
+    "true_negatives": 28874
+  },
+  "fixed_0_5_baseline": {
+    "recall": 0.7211933257622084,
+    "fpr": 0.3965882142948211,
+    "false_positives": 15553,
+    "false_negatives": 6383
+  },
+  "primary_minus_baseline": {
+    "recall": -0.1170175591858128,
+    "fpr": -0.13285054950659153,
+    "false_positives": -5210,
+    "false_negatives": 2679
+  },
+  "interpretation": "Observed external FPR and recall; a source-only empirical cap is not an external guarantee."
+}

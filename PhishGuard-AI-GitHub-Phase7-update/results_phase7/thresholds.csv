@@ -1,0 +1,7 @@
+representation,policy,threshold,fit_rows,calibration_rows,primary
+normalized_full,fixed_0_5,0.5,344319,90612,False
+normalized_full,pooled_cap,0.6272710061370828,344319,90612,False
+normalized_full,worst_source_cap,0.7395606210982615,344319,90612,False
+host_lexical,fixed_0_5,0.5,344319,90612,False
+host_lexical,pooled_cap,0.7107028329198904,344319,90612,False
+host_lexical,worst_source_cap,0.7461276760369293,344319,90612,True
