@@ -1,0 +1,15 @@
+Review the attached PhishGuard AI docs/PROTOCOL_PHASE8.md before execution.
+Phase 7 results are known: the four-corpus project held out Wangchuk,
+62,111 URL records (39,217 legitimate, 22,894 phishing), 19,181 groups,
+794 legitimate-containing groups and 18,391 phishing-containing groups.
+The prespecified host_lexical worst-source-cap Phase 7 FPR was .2637377,
+recall .6041758 (fixed .5: FPR .3965882, recall .7211933). Phase 7 model
+binaries and per-row scores were not retained; original outputs/audit
+and exact datasets are available locally. Challenge this protocol,
+especially replay-equivalence limits, class-skewed and mixed-class group
+bootstrap, paired estimator, conditional uncertainty, equal-domain
+summaries, and hypothetical prevalence cost assumptions. Check whether
+claims are warranted and identify blocking issues BEFORE Phase 8 is run.
+Do not tune the Phase 7 threshold or choose a new primary configuration.
+Do not invent results or claim fresh validation. Return a concise list of
+required fixes versus optional extensions. No raw URLs are necessary.
