@@ -81,4 +81,10 @@ The project uses only offline URL strings for feature extraction. Source biases 
 
 Emre Üner executed and reported the local experiments. ChatGPT and Claude assisted protocol design, implementation, review, interpretation and documentation; AI-assisted reviews are not peer review. Author approval and venue-specific disclosure are required before manuscript submission. The manuscript is distributed privately, not included here. No university endorsement or academic acceptance is claimed.
 
-**Rights:** Source datasets have their own terms. No raw URLs, model binaries or datasets are distributed in this package. A software license has not been selected; public availability alone does not grant an open-source license. Cite the research artifact using `CITATION.cff` and cite the original data sources.
+## License and rights
+
+The original software code at the repository root (including `phishguard/`, `app/`, `tests/`, and `verify_release.py`) is made available under the [MIT License](LICENSE), to the extent the project author holds the rights to license it. Third-party code and dependencies retain their respective licenses and notices.
+
+This grant does not extend to third-party datasets, research manuscripts, research figures or aggregate results, or historical release archives merely because they are hosted in this repository. Those materials retain their respective terms. The original frozen v14.0 research archive and experimental records are unchanged. No raw URLs, model binaries or datasets are distributed in this package.
+
+Please cite the research artifact using `CITATION.cff` and cite the original data sources. The citation request is not an additional condition of the MIT software license.
