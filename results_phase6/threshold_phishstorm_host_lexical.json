@@ -1,0 +1,14 @@
+{
+  "held_out": "phishstorm",
+  "representation": "host_lexical",
+  "thresholds": {
+    "fixed_0_5": 0.5,
+    "pooled_cap": 0.6400862368270398,
+    "worst_source_cap": 0.6999078329560753
+  },
+  "individual_caps": {
+    "phiusiil": 0.599868225780935,
+    "urlphish": 0.6999078329560753
+  },
+  "target_predictions_run": false
+}

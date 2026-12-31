@@ -1,0 +1,5 @@
+reference,target_clean_rows,domain_overlap_rows,key_overlap_rows,loose_key_overlap_rows,any_overlap_rows
+phiusiil,128130,50363,4083,4331,50365
+phishstorm,128130,28082,0,11,28082
+urlphish,128130,35583,42,139,35585
+union,128130,66017,4117,4438,66019

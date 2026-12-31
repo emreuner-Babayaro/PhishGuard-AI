@@ -1,0 +1,22 @@
+{
+  "phase": "12B-prep",
+  "code_sha256": "da2708684aec25ad74bf5382737e332aaecb03470d6657790546c012bbb53684",
+  "protocol_sha256": "50bc070ef2daeb3f8bed53858b200cfecddbb9536b637bbcd3a59f4e710f8637",
+  "addendum_sha256": "daf912f3721dba5328fdfadcb74473962ad15be83d680b18aee7309ecbaf3665",
+  "audit_manifest_sha256": "048cb2d104f0f452427c31df7c14d9ce69f453e453ddd246c8e1b97759361757",
+  "screen_manifest_sha256": "b825751132fb8ff0b9e1e142b026d670625438d4e7d7a90354160e97fd6d22c5",
+  "source": {
+    "doi": "10.5281/zenodo.21379702",
+    "version": "1.0",
+    "release_date": "2026-07-15",
+    "archive_name": "Phishing dataset.zip",
+    "archive_md5": "85937228498c1efffb2ee497389482a2",
+    "published_rows": 60000,
+    "published_phishing": 31641,
+    "published_benign": 28359,
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/21379702"
+  },
+  "winner": "host_hybrid_lr",
+  "baseline": "host_rf"
+}

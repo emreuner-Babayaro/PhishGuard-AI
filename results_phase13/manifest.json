@@ -1,0 +1,17 @@
+{
+  "phase": "13",
+  "code_sha256": "9146b4476cab8114d40d3fddbaf3bb9a88626111338c539bfb45862596449608",
+  "protocol_sha256": "d519e60f326306dbe4cc99e05803e591664a549cb0f61c49350221a967f27852",
+  "pin_sha256": "11720e280143b0b8c6e0411f9eb55a2f364a61795ede82206a7d649aa8861044",
+  "phase12b_manifest_sha256": "4fb9ea6f5348b825042cc73751985d9e95ed1e8b7d24653a09bd5e1dd3d7e5ef",
+  "training_run": false,
+  "predictions_run": false,
+  "outputs_sha256": {
+    "comparison.png": "d9c6b76e194d0bb56dc6fa149b12d46e6d92a133487decae027573660dfe2eb3",
+    "evidence_register.json": "4b399b1a7c98d43f7f78d7ea394e1dd9d3d140c7d8f10cd9aa1c49e1637a5ec8",
+    "model_comparison.csv": "5eeb6502b0c93213889eea8521225f1004e866d007318544ce202582cdd68033",
+    "paired_differences.csv": "1541ba8c7172362c973a4643a00c5dfd95590c5a37b56c0dbb492fef0ec0a3f8",
+    "scientific_report.md": "203e5920b1406d884ff424be73ba48d7b0b19b879f4ad2bbe9c2ce055816ac1a",
+    "scientific_summary.json": "13bbeb476a18a81aa0bc6c599fbcc15739d2d5e4e0698d93d9fb8176449a0ea3"
+  }
+}

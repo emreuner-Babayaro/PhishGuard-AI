@@ -1,0 +1,52 @@
+{
+  "phase": "12B-evaluate",
+  "reviewed_execution": {
+    "code_sha256": "45d81b9e3a6b5edc453700b6da86f7edd6f306ae4a656535e0d79d7ce15701c8",
+    "protocol_sha256": "7bb79708ab9e1805f6ac58a7fa2d873135f10abd3f823e5b5597d5a6fba0a6b2",
+    "pin_sha256": "2e1732b843359c68766f214415d6b94e08a9a996aa3d6cebfb796ceeacfef728"
+  },
+  "external_audit_sha256": "b7323dfac3e58686b9d2e39f8298af0fa79032677708fc302692e9566424d851",
+  "external_membership_sha256": "227f0b8e4dd89e221c450d1dedb34851e1c1385eeec8ce3803a6e331fd92d5ea",
+  "reference": {
+    "winner": "host_hybrid_lr",
+    "baseline": "host_rf",
+    "audit_sha256": "e8006d0b3b9f93213d571708a3e5022c5b2afe3a7488b9a34b3036f3c8538d22",
+    "audit_manifest_sha256": "048cb2d104f0f452427c31df7c14d9ce69f453e453ddd246c8e1b97759361757",
+    "screen_manifest_sha256": "b825751132fb8ff0b9e1e142b026d670625438d4e7d7a90354160e97fd6d22c5",
+    "addendum_sha256": "daf912f3721dba5328fdfadcb74473962ad15be83d680b18aee7309ecbaf3665",
+    "ranking_recall": 0.9029273681303507,
+    "transfer_recall": 0.9019607843137255,
+    "transfer_fpr": 0.04926502692475622,
+    "previous_selection_only": true
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "tldextract": "5.4.0",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  },
+  "fit_row_sha256": "fab9da30f488a64d6831095ed79608787f0db8a6df2cccc49725b3465f5e8ac7",
+  "calibration_row_sha256": "250bac418d25a3b68abd93017b5537ae206fd6209e571b3fca0577828493870e",
+  "models": [
+    "host_rf",
+    "host_hybrid_lr"
+  ],
+  "model_fingerprints_sha1": {
+    "host_rf": "c75abe67610629538280bb2ecfa2ef50fa5c5857",
+    "host_hybrid_lr": "9c237ba627c1acb080d436bae4db98086d6fe7f8"
+  },
+  "seed": 42,
+  "thresholds": {
+    "host_rf": 0.6141367461205752,
+    "host_hybrid_lr": 0.3420234316295786
+  },
+  "threshold_source": "October 2024 benign calibration only",
+  "ranking_threshold_used": false,
+  "external_predictions_run": false
+}

@@ -1,0 +1,104 @@
+{
+  "protocol": "3.0B",
+  "source": "https://data.mendeley.com/datasets/65z9twcx3r/2",
+  "doi": "10.17632/65z9twcx3r.2",
+  "urlphish_sha256": "d68b3cd0648dcf9c775347416ad1a8995e8a025921fbe3871ca6158d4db3c3a1",
+  "train_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+  "phishstorm_sha256": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+  "frozen_manifest_sha256": "3c90a1220f3ab533db787892c454aef70c63e4c47d3099c63acb89418f3236b3",
+  "frozen_models": {
+    "full_original": "e1032617810ebe5c8fc3620cacb55016d262d97bb188dfedccad03432b754c75",
+    "normalized_full": "de74408da6ee41fdc160f1ff54768f187debb06bb76884167e99b4789b56913d",
+    "host_original": "2ed3036277f2be8ef46e69f920c599b2944acd9351a54526ef13c038799bbf05",
+    "host_lexical": "db66b9f4dc36d6164aba74add4f8e236a71178a815ad90ba9684fd6f0724f108"
+  },
+  "protocol_sha256": "aea682c7e4f75c53eb42a219edaf598a4835e60fb31127f79fa9a7aa4c3bee89",
+  "phase3b_code_sha256": "8b822a35d117086d2b7e98914e6fd10c929936c3b1220f6be77ed88b68b76046",
+  "record_disposition": {
+    "raw_rows": 116600,
+    "raw_by_class": {
+      "0": 100000,
+      "1": 16600
+    },
+    "invalid_url_rows_by_class": {
+      "0": 0,
+      "1": 2
+    },
+    "conflicting_label_rows": 0,
+    "duplicate_rows_removed": 1511,
+    "clean_rows": 115087,
+    "clean_by_class": {
+      "0": 98544,
+      "1": 16543
+    },
+    "source_url_column": "url",
+    "source_label_column": "label",
+    "encoding": "utf-8-sig (strict)",
+    "official_counts_match": true
+  },
+  "overlap": {
+    "training": {
+      "domain": 19996,
+      "canonical": 2369,
+      "loose": 5458
+    },
+    "previous_phishstorm": {
+      "domain": 9400,
+      "canonical": 0,
+      "loose": 15
+    },
+    "union": {
+      "domain": 21360,
+      "canonical": 2369,
+      "loose": 5473
+    }
+  },
+  "cohorts": [
+    {
+      "subset": "cleaned",
+      "rows": 115087,
+      "benign_rows": 98544,
+      "benign_domains": 86760,
+      "benign_largest_domain_share": 0.0022223575255723334,
+      "phishing_rows": 16543,
+      "phishing_domains": 6920,
+      "phishing_largest_domain_share": 0.14767575409538777,
+      "eligible": true
+    },
+    {
+      "subset": "train_disjoint",
+      "rows": 95091,
+      "benign_rows": 86065,
+      "benign_domains": 79795,
+      "benign_largest_domain_share": 0.0017196305118224598,
+      "phishing_rows": 9026,
+      "phishing_domains": 6739,
+      "phishing_largest_domain_share": 0.023266120097496124,
+      "eligible": true
+    },
+    {
+      "subset": "both_disjoint",
+      "rows": 93727,
+      "benign_rows": 84727,
+      "benign_domains": 79129,
+      "benign_largest_domain_share": 0.0017467867385839225,
+      "phishing_rows": 9000,
+      "phishing_domains": 6729,
+      "phishing_largest_domain_share": 0.023333333333333334,
+      "eligible": true
+    }
+  ],
+  "primary_subset": "both_disjoint",
+  "primary_eligible": true,
+  "min_class_rows": 100,
+  "min_class_domains": 100,
+  "threshold": 0.5,
+  "model_predictions_run": true,
+  "model_training_run": false,
+  "audit_sha256": "5c38bb2e57ffe52cff693451092c3d91bbe0d3b3ad117267558086993151f60e",
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4",
+  "tldextract": "5.4.0"
+}

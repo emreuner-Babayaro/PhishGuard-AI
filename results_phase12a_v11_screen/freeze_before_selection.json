@@ -1,0 +1,92 @@
+{
+  "reviewed_execution": {
+    "code_sha256": "10b382f17ceb61cca1102175da432b4b29299f27cbf84ce94df05b485acb9c1f",
+    "protocol_sha256": "026e68a7877dadb1efe35a8c86f3500ce8b5888cf3e1fd0e886b4b62759a7bb0",
+    "pin_sha256": "bc9232541511cb66d8b9d641caabfcf1a950591b92985f6ac3f2ac488e5d3135"
+  },
+  "status": "all_candidates_and_operating_thresholds_frozen",
+  "audit_sha256": "e8006d0b3b9f93213d571708a3e5022c5b2afe3a7488b9a34b3036f3c8538d22",
+  "partition": [
+    {
+      "role": "inner_fit",
+      "start": "2024-07-02",
+      "end": "2024-08-31",
+      "ordered_row_index_sha256": "278946b684c1306365b8b2f3a8997233d30e2903cd309f7d1c436988ab5495b0",
+      "rows": 150148,
+      "domains": 67055,
+      "benign_rows": 83698,
+      "benign_domains": 38820,
+      "benign_largest_domain_share": 0.03973810604793424,
+      "phishing_rows": 66450,
+      "phishing_domains": 28317,
+      "phishing_largest_domain_share": 0.13730624529721594,
+      "eligible": true
+    },
+    {
+      "role": "inner_calibration",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "ordered_row_index_sha256": "571d067ccf495210781c22a0fd151ef82c8a75550144a0a8591388c4390496cc",
+      "rows": 20254,
+      "domains": 17978,
+      "benign_rows": 13745,
+      "benign_domains": 12470,
+      "benign_largest_domain_share": 0.0008002910149145144,
+      "phishing_rows": 6509,
+      "phishing_domains": 5510,
+      "phishing_largest_domain_share": 0.01060070671378092,
+      "eligible": true
+    },
+    {
+      "role": "inner_selection",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "ordered_row_index_sha256": "8f40896139150dacf35e9fb7df14382da124fd93d21e4e4e5e658d823c41ad51",
+      "rows": 20984,
+      "domains": 18038,
+      "benign_rows": 13742,
+      "benign_domains": 12412,
+      "benign_largest_domain_share": 0.0008732353369233009,
+      "phishing_rows": 7242,
+      "phishing_domains": 5627,
+      "phishing_largest_domain_share": 0.011737089201877934,
+      "eligible": true
+    }
+  ],
+  "candidate_order": [
+    "host_rf",
+    "normalized_full_rf",
+    "host_char_lr",
+    "host_hybrid_lr"
+  ],
+  "seed": 42,
+  "operating_thresholds": {
+    "host_rf": {
+      "fixed_0_5": 0.5,
+      "calibrated_cap": 0.6269281634930729
+    },
+    "normalized_full_rf": {
+      "fixed_0_5": 0.5,
+      "calibrated_cap": 0.6230310539030365
+    },
+    "host_char_lr": {
+      "fixed_0_5": 0.5,
+      "calibrated_cap": 0.36626437126280054
+    },
+    "host_hybrid_lr": {
+      "fixed_0_5": 0.5,
+      "calibrated_cap": 0.3531469827723858
+    }
+  },
+  "ranking_thresholds_frozen": false,
+  "ranking_thresholds_policy": "ranking_only_selection_cap",
+  "selection_predictions_run": false,
+  "external_target": {
+    "name": "Phishing and Legitimate Websites Dataset",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.21379702",
+    "release_date": "2026-07-15",
+    "status": "designated_before_screening_conditional_on_unscored_audit",
+    "temporal_independence_claim": false
+  }
+}

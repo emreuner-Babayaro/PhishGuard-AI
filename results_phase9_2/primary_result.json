@@ -1,0 +1,214 @@
+{
+  "primary_representation": "host_lexical",
+  "primary_policy": "calibrated_cap",
+  "calibration_target_fpr": 0.05,
+  "union_domains": 106348,
+  "bootstrap_draws": 2000,
+  "valid_draws": 2000,
+  "discarded_draws": 0,
+  "periods": {
+    "early_test": {
+      "metrics": {
+        "period": "early_test",
+        "representation": "host_lexical",
+        "policy": "calibrated_cap",
+        "threshold": 0.6141367461205752,
+        "rows": 55357,
+        "phishing_rows": 28201,
+        "tn": 25667,
+        "fp": 1489,
+        "fn": 15136,
+        "tp": 13065,
+        "accuracy": 0.6996766443268241,
+        "precision": 0.8976913563281572,
+        "recall": 0.46328144392042836,
+        "f1": 0.6111565898725295,
+        "fpr": 0.054831344822507,
+        "balanced_accuracy": 0.7042250495489606,
+        "roc_auc": 0.7542015079198972,
+        "average_precision": 0.8051731844895605
+      },
+      "external_fpr_cap_met": false,
+      "intervals": {
+        "fpr": {
+          "period": "early_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "fpr",
+          "estimate": 0.054831344822507,
+          "lower_95": 0.05176751410193291,
+          "upper_95": 0.0578169843005817,
+          "valid_draws": 2000
+        },
+        "recall": {
+          "period": "early_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "recall",
+          "estimate": 0.46328144392042836,
+          "lower_95": 0.42042686998469825,
+          "upper_95": 0.508931599899323,
+          "valid_draws": 2000
+        },
+        "f1": {
+          "period": "early_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "f1",
+          "estimate": 0.6111565898725295,
+          "lower_95": 0.5705462919363496,
+          "upper_95": 0.6512543189786517,
+          "valid_draws": 2000
+        },
+        "precision": {
+          "period": "early_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "precision",
+          "estimate": 0.8976913563281572,
+          "lower_95": 0.8837952510409905,
+          "upper_95": 0.910481003030303,
+          "valid_draws": 2000
+        },
+        "balanced_accuracy": {
+          "period": "early_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "balanced_accuracy",
+          "estimate": 0.7042250495489606,
+          "lower_95": 0.6822827804602078,
+          "upper_95": 0.7264392124265784,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "late_test": {
+      "metrics": {
+        "period": "late_test",
+        "representation": "host_lexical",
+        "policy": "calibrated_cap",
+        "threshold": 0.6141367461205752,
+        "rows": 95047,
+        "phishing_rows": 59682,
+        "tn": 33458,
+        "fp": 1907,
+        "fn": 31523,
+        "tp": 28159,
+        "accuracy": 0.6482792723599903,
+        "precision": 0.9365728730127054,
+        "recall": 0.4718172983479106,
+        "f1": 0.627512590809823,
+        "fpr": 0.053923370564117064,
+        "balanced_accuracy": 0.7089469638918967,
+        "roc_auc": 0.8015037453345089,
+        "average_precision": 0.8866380984768045
+      },
+      "external_fpr_cap_met": false,
+      "intervals": {
+        "fpr": {
+          "period": "late_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "fpr",
+          "estimate": 0.053923370564117064,
+          "lower_95": 0.051235266744481325,
+          "upper_95": 0.05673408319041714,
+          "valid_draws": 2000
+        },
+        "recall": {
+          "period": "late_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "recall",
+          "estimate": 0.4718172983479106,
+          "lower_95": 0.45746309123312223,
+          "upper_95": 0.4869362794393761,
+          "valid_draws": 2000
+        },
+        "f1": {
+          "period": "late_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "f1",
+          "estimate": 0.627512590809823,
+          "lower_95": 0.6139415455939663,
+          "upper_95": 0.6415252481979389,
+          "valid_draws": 2000
+        },
+        "precision": {
+          "period": "late_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "precision",
+          "estimate": 0.9365728730127054,
+          "lower_95": 0.9317896150538586,
+          "upper_95": 0.9409600461760489,
+          "valid_draws": 2000
+        },
+        "balanced_accuracy": {
+          "period": "late_test",
+          "representation": "host_lexical",
+          "policy": "calibrated_cap",
+          "metric": "balanced_accuracy",
+          "estimate": 0.7089469638918967,
+          "lower_95": 0.7018122070984408,
+          "upper_95": 0.7166799136837599,
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "late_minus_early": {
+    "fpr": {
+      "contrast": "late_minus_early",
+      "representation": "host_lexical",
+      "policy": "calibrated_cap",
+      "metric": "fpr",
+      "estimate": -0.0009079742583899333,
+      "lower_95": -0.004640685070082403,
+      "upper_95": 0.002783149308963415,
+      "valid_draws": 2000
+    },
+    "recall": {
+      "contrast": "late_minus_early",
+      "representation": "host_lexical",
+      "policy": "calibrated_cap",
+      "metric": "recall",
+      "estimate": 0.008535854427482226,
+      "lower_95": -0.03778385732006332,
+      "upper_95": 0.053067944168976124,
+      "valid_draws": 2000
+    },
+    "f1": {
+      "contrast": "late_minus_early",
+      "representation": "host_lexical",
+      "policy": "calibrated_cap",
+      "metric": "f1",
+      "estimate": 0.016356000937293502,
+      "lower_95": -0.025492590848204575,
+      "upper_95": 0.05834778239584879,
+      "valid_draws": 2000
+    },
+    "precision": {
+      "contrast": "late_minus_early",
+      "representation": "host_lexical",
+      "policy": "calibrated_cap",
+      "metric": "precision",
+      "estimate": 0.0388815166845482,
+      "lower_95": 0.025309143286439607,
+      "upper_95": 0.053296130321223475,
+      "valid_draws": 2000
+    },
+    "balanced_accuracy": {
+      "contrast": "late_minus_early",
+      "representation": "host_lexical",
+      "policy": "calibrated_cap",
+      "metric": "balanced_accuracy",
+      "estimate": 0.004721914342936118,
+      "lower_95": -0.01837344871749091,
+      "upper_95": 0.02702928286458993,
+      "valid_draws": 2000
+    }
+  },
+  "interpretation": "Retrospective chronological comparison; conditional domain-cluster intervals, not causal drift or deployment guarantees."
+}

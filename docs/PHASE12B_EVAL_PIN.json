@@ -1,0 +1,26 @@
+{
+  "phase": "12B-evaluate",
+  "code_sha256": "45d81b9e3a6b5edc453700b6da86f7edd6f306ae4a656535e0d79d7ce15701c8",
+  "protocol_sha256": "7bb79708ab9e1805f6ac58a7fa2d873135f10abd3f823e5b5597d5a6fba0a6b2",
+  "external_audit_sha256": "b7323dfac3e58686b9d2e39f8298af0fa79032677708fc302692e9566424d851",
+  "external_audit_pin": {
+    "code_sha256": "d247f7603502b7c939b46d987b89e85b9a9663be189f094753e4a86c4a103e9d",
+    "protocol_sha256": "db175e83230447a1b95c5edf045b1770b2bdb4f7b308571d43fd0c96e605e736",
+    "pin_sha256": "36f926661fc20236ae49035f27741464fe51e4ac3ed293da136eb9843d5bebc0"
+  },
+  "addendum_sha256": "daf912f3721dba5328fdfadcb74473962ad15be83d680b18aee7309ecbaf3665",
+  "test_membership_sha256": "227f0b8e4dd89e221c450d1dedb34851e1c1385eeec8ce3803a6e331fd92d5ea",
+  "models": [
+    "host_rf",
+    "host_hybrid_lr"
+  ],
+  "helper_sha256": {
+    "phase12a.py": "4568aa9a0f11338a8d3caaedc1650dae3ca0cea3f9116efd41184fb07db96df8",
+    "phase12a_v11.py": "10b382f17ceb61cca1102175da432b4b29299f27cbf84ce94df05b485acb9c1f",
+    "phase9_evaluate.py": "280261597bd1f87d46da3cd08508a37c9226655dd078d00c9f4a57d3b767a0db",
+    "phase9_revision.py": "7a6155e2621977abe82f5351ea947a37fa5f542521161c4e0d0caf6a869b0e34",
+    "phase6.py": "4f1e62ed2306574d98c4d018721e516bd8f4b02bc9432fafd9826d147ce93b21",
+    "phase3_features.py": "c5f941d56308708fbb2b8379de4b6646ce1a3b8caaaf59f93f2266405b240ae8",
+    "phase12b_audit.py": "d247f7603502b7c939b46d987b89e85b9a9663be189f094753e4a86c4a103e9d"
+  }
+}

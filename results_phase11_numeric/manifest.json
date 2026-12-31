@@ -1,0 +1,131 @@
+{
+  "phase": "11D",
+  "phase10_manifest_sha256": "60d1f2054e5250d38adcb10f15c5f422b5f093998d979c922058ded1434e3a91",
+  "code_sha256": "8734b588cc23f3f819777f064a7c3a5ced1980a48d7ead67212bdb2ec50b671c",
+  "protocol_sha256": "1c681bc72526342f7cd53d501a5f35fc5dfe476810852568a71053fcd9e31926",
+  "pin_sha256": "46f3be859d9b5ce308f1be5210454dc92bc20de84012ca9490d982aef23e92da",
+  "phase11_reviewed_snapshot": {
+    "code_sha256": "25cafd41365d07955c1d38abed6bcaf046e40aa5e7bdcdcd99b7c57543dceae3",
+    "protocol_sha256": "b21759feed32aa2b7694b3ee2a23022953874bb3ca3f3380c613b87f3a21bc39",
+    "review_pin_sha256": "9c4b7ffc0605f78b9fb955184fa64f2857f0ce0c606939a361d26a8cee2aed11",
+    "protocol_version": "1.1"
+  },
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "tldextract": "5.4.0"
+  },
+  "python": "3.12.10",
+  "release": {
+    "repo": "phreshphish/phreshphish",
+    "tag": "v1.0.1",
+    "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+    "source_counts": {
+      "train": {
+        "benign": 276729,
+        "phish": 221526
+      },
+      "test": {
+        "benign": 91260,
+        "phish": 76800
+      }
+    },
+    "download_manifest_sha256": "76470d9099cbfdcb294cf2cf721e3fff74047f2a37dc32709496a22ea45018aa",
+    "metadata_sha256": "91829a54aa0a5cc20532927a59e0f2516a4ac90dad9ea101d843ce6f1e88eeb0"
+  },
+  "cohorts": [
+    {
+      "role": "fit",
+      "start_inclusive": "2024-07-01",
+      "end_exclusive": "2024-10-01",
+      "valid_input_rows": 255336,
+      "development_overlap_rows_removed": 0,
+      "earlier_test_key_rows_removed_additional": 0,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 4444,
+      "ordered_row_index_sha256": "fab9da30f488a64d6831095ed79608787f0db8a6df2cccc49725b3465f5e8ac7",
+      "rows": 250892,
+      "domains": 103071,
+      "benign_rows": 157908,
+      "benign_domains": 63727,
+      "benign_largest_domain_share": 0.0394090229754034,
+      "phishing_rows": 92984,
+      "phishing_domains": 39470,
+      "phishing_largest_domain_share": 0.1757184031661361,
+      "eligible": true
+    },
+    {
+      "role": "calibration",
+      "start_inclusive": "2024-10-01",
+      "end_exclusive": "2024-11-01",
+      "valid_input_rows": 38843,
+      "development_overlap_rows_removed": 15976,
+      "earlier_test_key_rows_removed_additional": 0,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 2326,
+      "ordered_row_index_sha256": "250bac418d25a3b68abd93017b5537ae206fd6209e571b3fca0577828493870e",
+      "rows": 20541,
+      "domains": 15179,
+      "benign_rows": 4769,
+      "benign_domains": 4704,
+      "benign_largest_domain_share": 0.000838750262109457,
+      "phishing_rows": 15772,
+      "phishing_domains": 10475,
+      "phishing_largest_domain_share": 0.006086735987826528,
+      "eligible": true
+    },
+    {
+      "role": "early_test",
+      "start_inclusive": "2025-05-01",
+      "end_exclusive": "2025-09-01",
+      "valid_input_rows": 123625,
+      "development_overlap_rows_removed": 66878,
+      "earlier_test_key_rows_removed_additional": 0,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 1390,
+      "ordered_row_index_sha256": "4b84e8ab6ac3902eb69eefd90adefe442700f784fec0cb0504119d0d6490e64c",
+      "rows": 55357,
+      "domains": 41577,
+      "benign_rows": 27156,
+      "benign_domains": 25192,
+      "benign_largest_domain_share": 0.0004418912947414936,
+      "phishing_rows": 28201,
+      "phishing_domains": 16401,
+      "phishing_largest_domain_share": 0.01904187794759051,
+      "eligible": true
+    },
+    {
+      "role": "late_test",
+      "start_inclusive": "2025-09-01",
+      "end_exclusive": "2026-01-01",
+      "valid_input_rows": 178507,
+      "development_overlap_rows_removed": 81573,
+      "earlier_test_key_rows_removed_additional": 21,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 1866,
+      "ordered_row_index_sha256": "1ae0f8052b0cf0fd7bcbc55a56a5f6523ec820d53004165c70816958542469c2",
+      "rows": 95047,
+      "domains": 67907,
+      "benign_rows": 35365,
+      "benign_domains": 31750,
+      "benign_largest_domain_share": 0.0005938074367312315,
+      "phishing_rows": 59682,
+      "phishing_domains": 36185,
+      "phishing_largest_domain_share": 0.005713615495459267,
+      "eligible": true
+    }
+  ],
+  "training_run": true,
+  "test_predictions_run": false,
+  "test_tuning": false,
+  "raw_scores_retained": false,
+  "models_retained": false,
+  "fits": 10,
+  "outputs_sha256": {
+    "calibration_mode_metrics.csv": "7083d94aff9d51cc91e9cdba4de064abe8172e8937c1129ab87021e4124b7a44",
+    "calibration_threshold_comparison.csv": "5d03d2d873d2f345475464c2c0b72b3061cdd5691ef402f3bb8988fed1079205",
+    "primary_result.json": "bb1733c658572d26de24a9fdb17bb4074e67bed4a291c8bd897c2fef161ae78e",
+    "score_repeat_differences.csv": "e32c7368da18a91d803f248b5e383a3ffbaf51f38a0f89e90655d1cb1b0f18a3"
+  }
+}

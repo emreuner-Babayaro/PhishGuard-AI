@@ -1,0 +1,9 @@
+dataset,source_label,source_count,source_count_scope,internal_label,internal_meaning,clean_count,mapping_evidence
+phiusiil,0,100945,raw_records,1,phishing,100047,"UCI explicit: source 1 legitimate, 0 phishing; inverted"
+phiusiil,1,134850,raw_records,0,legitimate,134849,"UCI explicit: source 1 legitimate, 0 phishing; inverted"
+phishstorm,0,48009,valid_parsed_records,0,legitimate,48009,"Aalto explicit: source 0 legitimate, 1 phishing; retained"
+phishstorm,1,47901,valid_parsed_records,1,phishing,47793,"Aalto explicit: source 0 legitimate, 1 phishing; retained"
+urlphish,0,100000,raw_records,0,legitimate,98544,"Mendeley v2 explicit: source 0 legitimate, 1 phishing; retained"
+urlphish,1,16600,raw_records,1,phishing,16543,"Mendeley v2 explicit: source 0 legitimate, 1 phishing; retained"
+wangchuk,0,94919,raw_records,0,legitimate,74523,"Count-based inference from publisher's unequal totals: 0 legitimate, 1 phishing"
+wangchuk,1,54807,raw_records,1,phishing,53607,"Count-based inference from publisher's unequal totals: 0 legitimate, 1 phishing"

@@ -1,0 +1,18 @@
+{
+  "phase": "12B-audit",
+  "code_sha256": "d247f7603502b7c939b46d987b89e85b9a9663be189f094753e4a86c4a103e9d",
+  "protocol_sha256": "db175e83230447a1b95c5edf045b1770b2bdb4f7b308571d43fd0c96e605e736",
+  "pin_sha256": "36f926661fc20236ae49035f27741464fe51e4ac3ed293da136eb9843d5bebc0",
+  "outputs_sha256": {
+    "attrition.csv": "05b6a21f52db3bc07d26b497adbb3d25c968a11f4d802bce0e578cd44b60a3dd",
+    "audit.json": "b7323dfac3e58686b9d2e39f8298af0fa79032677708fc302692e9566424d851",
+    "cohorts.csv": "83300b28ff27e1ac10ad8a1e044df8b72fe0b9a935adf1f18ee2033c888f0e2b",
+    "overlap.csv": "0929aae72b26dbaa4c0d4ef03d21da4fe75b131472d997bd602b69dba3a22694",
+    "reference_coverage.csv": "9b7b23245f3bd467709e387743c74332425e1ab99ebc9cb3c092e1df77bab8fa",
+    "structure_shares.csv": "5c4340f57204d67bc57a9232849e16fba2f372f372e3c0859ad00a8f10e1c59c"
+  },
+  "workbook_inspection_sha256": "60624407469196baff9b18fb9f352f4273afb52f3322d84c9394da61ebf17982",
+  "eligible": true,
+  "training_run": false,
+  "predictions_run": false
+}

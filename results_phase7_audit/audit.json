@@ -1,0 +1,785 @@
+{
+  "protocol": "7.0",
+  "scope": "newly evaluated retrospective corpus; upstream independence not established",
+  "primary_representation": "host_lexical",
+  "primary_policy": "worst_source_cap",
+  "primary_cohort": "disjoint from all three original cleaned sources by domain, canonical and loose key",
+  "target_empirical_fpr": 0.05,
+  "target_label_evidence": "inference from unequal official class counts",
+  "source_input_sha256": {
+    "phiusiil": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+    "phishstorm": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+    "urlphish": "d68b3cd0648dcf9c775347416ad1a8995e8a025921fbe3871ca6158d4db3c3a1",
+    "wangchuk": "fccce1a99282b3cd8a1fe08fa83350fe44f7afc4c8889a6d0a94ef9c4d7897e3"
+  },
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "tldextract": "5.4.0"
+  },
+  "python": "3.12.10",
+  "phase6_manifest_sha256": "a87b34176facbfd8ad4e8a722a46a37cc7d6d952c853ddf9c7758d2b711c9699",
+  "prior_code_sha256": {
+    "phase3.py": "bfe71d030fd14b11e5415ed06c0f32a764a5b525dba84bcb39bc83aea295c0db",
+    "phase3_features.py": "c5f941d56308708fbb2b8379de4b6646ce1a3b8caaaf59f93f2266405b240ae8",
+    "features.py": "e79cc8da4deea028b790c5da553b1c6dd55211d85c6a2b8d1c6ab7a1e9ffcab0",
+    "data.py": "d57bf485b6c9dfadca9b1df5daaa2967b2bbaf355e007615a99dd38f8c47e18f",
+    "experiment.py": "14c9caca315972d5e7701db68b366e4aab1efb7691711fa7b58fdfb613c935c3",
+    "phishstorm.py": "f4b0dc84124841a91543fefdc7212ed688f7e53eb9ef7ede031c0bceb0313c72",
+    "phishstorm_input.py": "0a755ac2e33f6715d35e02d5a66e1dc08980594d3e8fe3fa85aa32482bd0c2ca",
+    "phase3b.py": "8b822a35d117086d2b7e98914e6fd10c929936c3b1220f6be77ed88b68b76046"
+  },
+  "phase5_6_files_sha256": {
+    "phishguard/phase5.py": "6f042d18e77e0ffe3cfc8465a2fe44c71c695a33c46f52060b8e4f68df0960e2",
+    "phishguard/phase6.py": "4f1e62ed2306574d98c4d018721e516bd8f4b02bc9432fafd9826d147ce93b21",
+    "docs/PROTOCOL_PHASE5.md": "b9f8ef1e0b87117293845f106dada9cd30b9f3966a3ec7e9459d4484cbdfcc80",
+    "docs/PROTOCOL_PHASE6.md": "70fa56e282b6d4ebe62cef1660c4de5d599a2cc87c09945dd0f55e4228bb9757"
+  },
+  "protocol_sha256": "fc01beb1433e1043594255558ee66ecf37965fe2398a9490e7f3b3983bc371fe",
+  "audit_code_sha256": "8df97abe692fe923d12c5708d3a0a15d1e84cfa3d5140e40ba7b520b2e87e50c",
+  "inspection_code_sha256": "a3fcbe6a0131f71c3623d4f0eb4998d7e675b283de48caecd65b88369e3744ee",
+  "seed": 42,
+  "calibration_group_fraction": 0.2,
+  "minimum_rows_and_domains_per_class": 100,
+  "cleaning": {
+    "phiusiil": {
+      "raw_rows": 235795,
+      "dropped_missing_or_empty": 0,
+      "conflicting_label_rows": 2,
+      "duplicate_rows_removed": 897,
+      "clean_rows": 234896,
+      "rows_without_hostname": 0,
+      "phishing": 100047,
+      "legitimate": 134849
+    },
+    "phishstorm": {
+      "physical_nonblank_lines": 95977,
+      "blank_lines": 4,
+      "malformed_lines": 65,
+      "invalid_label_lines": 0,
+      "empty_or_control_url_lines": 2,
+      "valid_input_rows": 95910,
+      "by_class": {
+        "0": {
+          "valid": 48009,
+          "explicit_scheme": 0,
+          "excluded_empty_or_control": 0
+        },
+        "1": {
+          "valid": 47901,
+          "explicit_scheme": 0,
+          "excluded_empty_or_control": 2
+        }
+      },
+      "zip_sha256": "14f9cc826544f7e416bd88d3d247c4a86f35600b661f33347d059ace7bf63949",
+      "csv_sha256": "f7229c4f5f105a74f5b72df71ed8154f9fca10b6535b488192434fd988c848d3",
+      "encoding": "latin-1",
+      "record_rule": "one nonblank LF-delimited physical line per candidate",
+      "unparseable_or_implausible_by_class": {
+        "0": 0,
+        "1": 5
+      },
+      "conflicting_label_rows": 0,
+      "duplicates_removed": 103,
+      "clean_rows": 95802
+    },
+    "urlphish": {
+      "raw_rows": 116600,
+      "raw_by_class": {
+        "0": 100000,
+        "1": 16600
+      },
+      "invalid_url_rows_by_class": {
+        "0": 0,
+        "1": 2
+      },
+      "conflicting_label_rows": 0,
+      "duplicate_rows_removed": 1511,
+      "clean_rows": 115087,
+      "clean_by_class": {
+        "0": 98544,
+        "1": 16543
+      },
+      "source_url_column": "url",
+      "source_label_column": "label",
+      "encoding": "utf-8-sig (strict)",
+      "official_counts_match": true
+    },
+    "wangchuk": {
+      "raw_rows": 149726,
+      "raw_by_class": {
+        "0": 94919,
+        "1": 54807
+      },
+      "invalid_url_rows_by_class": {
+        "0": 2,
+        "1": 2
+      },
+      "conflicting_label_rows": 0,
+      "duplicate_rows_removed": 21592,
+      "clean_rows": 128130,
+      "clean_by_class": {
+        "0": 74523,
+        "1": 53607
+      },
+      "source_url_column": "URL",
+      "source_label_column": "Label",
+      "encoding": "utf-8-sig (strict)",
+      "official_counts_match": true
+    }
+  },
+  "labels": [
+    {
+      "dataset": "phiusiil",
+      "source_label": 0,
+      "source_count": 100945,
+      "source_count_scope": "raw_records",
+      "internal_label": 1,
+      "internal_meaning": "phishing",
+      "clean_count": 100047,
+      "mapping_evidence": "UCI explicit: source 1 legitimate, 0 phishing; inverted"
+    },
+    {
+      "dataset": "phiusiil",
+      "source_label": 1,
+      "source_count": 134850,
+      "source_count_scope": "raw_records",
+      "internal_label": 0,
+      "internal_meaning": "legitimate",
+      "clean_count": 134849,
+      "mapping_evidence": "UCI explicit: source 1 legitimate, 0 phishing; inverted"
+    },
+    {
+      "dataset": "phishstorm",
+      "source_label": 0,
+      "source_count": 48009,
+      "source_count_scope": "valid_parsed_records",
+      "internal_label": 0,
+      "internal_meaning": "legitimate",
+      "clean_count": 48009,
+      "mapping_evidence": "Aalto explicit: source 0 legitimate, 1 phishing; retained"
+    },
+    {
+      "dataset": "phishstorm",
+      "source_label": 1,
+      "source_count": 47901,
+      "source_count_scope": "valid_parsed_records",
+      "internal_label": 1,
+      "internal_meaning": "phishing",
+      "clean_count": 47793,
+      "mapping_evidence": "Aalto explicit: source 0 legitimate, 1 phishing; retained"
+    },
+    {
+      "dataset": "urlphish",
+      "source_label": 0,
+      "source_count": 100000,
+      "source_count_scope": "raw_records",
+      "internal_label": 0,
+      "internal_meaning": "legitimate",
+      "clean_count": 98544,
+      "mapping_evidence": "Mendeley v2 explicit: source 0 legitimate, 1 phishing; retained"
+    },
+    {
+      "dataset": "urlphish",
+      "source_label": 1,
+      "source_count": 16600,
+      "source_count_scope": "raw_records",
+      "internal_label": 1,
+      "internal_meaning": "phishing",
+      "clean_count": 16543,
+      "mapping_evidence": "Mendeley v2 explicit: source 0 legitimate, 1 phishing; retained"
+    },
+    {
+      "dataset": "wangchuk",
+      "source_label": 0,
+      "source_count": 94919,
+      "source_count_scope": "raw_records",
+      "internal_label": 0,
+      "internal_meaning": "legitimate",
+      "clean_count": 74523,
+      "mapping_evidence": "Count-based inference from publisher's unequal totals: 0 legitimate, 1 phishing"
+    },
+    {
+      "dataset": "wangchuk",
+      "source_label": 1,
+      "source_count": 54807,
+      "source_count_scope": "raw_records",
+      "internal_label": 1,
+      "internal_meaning": "phishing",
+      "clean_count": 53607,
+      "mapping_evidence": "Count-based inference from publisher's unequal totals: 0 legitimate, 1 phishing"
+    }
+  ],
+  "known_root_check": [
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "google.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "microsoft.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "apple.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "wikipedia.org",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "github.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "amazon.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "bbc.com",
+      "internal_0_legitimate": 1,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "nytimes.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "nasa.gov",
+      "internal_0_legitimate": 1,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phiusiil",
+      "known_root_host": "harvard.edu",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "google.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "microsoft.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "apple.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "wikipedia.org",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "github.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "amazon.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "bbc.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "nytimes.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "nasa.gov",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "phishstorm",
+      "known_root_host": "harvard.edu",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "google.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "microsoft.com",
+      "internal_0_legitimate": 1,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "apple.com",
+      "internal_0_legitimate": 1,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "wikipedia.org",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "github.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "amazon.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "bbc.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "nytimes.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "nasa.gov",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "urlphish",
+      "known_root_host": "harvard.edu",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "google.com",
+      "internal_0_legitimate": 5,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "microsoft.com",
+      "internal_0_legitimate": 4,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "apple.com",
+      "internal_0_legitimate": 4,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "wikipedia.org",
+      "internal_0_legitimate": 4,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "github.com",
+      "internal_0_legitimate": 3,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "amazon.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "bbc.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "nytimes.com",
+      "internal_0_legitimate": 0,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "nasa.gov",
+      "internal_0_legitimate": 4,
+      "internal_1_phishing": 0
+    },
+    {
+      "dataset": "wangchuk",
+      "known_root_host": "harvard.edu",
+      "internal_0_legitimate": 1,
+      "internal_1_phishing": 0
+    }
+  ],
+  "cohorts": [
+    {
+      "source": "phiusiil",
+      "role": "fit",
+      "cross_source_duplicate_rows_removed": 5364,
+      "residual_overlap_rows_removed": 0,
+      "ordered_index_sha256": "82383572c341f96b4ec753bc4e85543ed3002182a2739df8fd978a65f99e2689",
+      "rows": 180108,
+      "domains": 153979,
+      "benign_rows": 103560,
+      "benign_domains": 101594,
+      "benign_largest_domain_share": 0.0011394360757049054,
+      "phishing_rows": 76548,
+      "phishing_domains": 52462,
+      "phishing_largest_domain_share": 0.020248732821236348,
+      "eligible": true
+    },
+    {
+      "source": "phiusiil",
+      "role": "calibration",
+      "cross_source_duplicate_rows_removed": 5364,
+      "residual_overlap_rows_removed": 2,
+      "ordered_index_sha256": "18b12e270c506c16497fd6a0ea9d32fc63053c23de78ec3968a3b1c9ea126520",
+      "rows": 49422,
+      "domains": 38671,
+      "benign_rows": 25940,
+      "benign_domains": 25538,
+      "benign_largest_domain_share": 0.0027370855821125676,
+      "phishing_rows": 23482,
+      "phishing_domains": 13153,
+      "phishing_largest_domain_share": 0.131121710246146,
+      "eligible": true
+    },
+    {
+      "source": "phishstorm",
+      "role": "fit",
+      "cross_source_duplicate_rows_removed": 15,
+      "residual_overlap_rows_removed": 0,
+      "ordered_index_sha256": "2aa056f92747cd2ec26eddf44dd07f84dc3bad781e8ec64e3d5ae17a565f1b8e",
+      "rows": 75565,
+      "domains": 29589,
+      "benign_rows": 39000,
+      "benign_domains": 14375,
+      "benign_largest_domain_share": 0.08235897435897437,
+      "phishing_rows": 36565,
+      "phishing_domains": 15253,
+      "phishing_largest_domain_share": 0.008122521536988924,
+      "eligible": true
+    },
+    {
+      "source": "phishstorm",
+      "role": "calibration",
+      "cross_source_duplicate_rows_removed": 15,
+      "residual_overlap_rows_removed": 0,
+      "ordered_index_sha256": "e4bf6b9cd8939a07c0a29f35a7c9ecf2dd73488b25fef28026fcdd7e168e9d26",
+      "rows": 20222,
+      "domains": 7477,
+      "benign_rows": 8994,
+      "benign_domains": 3621,
+      "benign_largest_domain_share": 0.07916388703580164,
+      "phishing_rows": 11228,
+      "phishing_domains": 3869,
+      "phishing_largest_domain_share": 0.13599928749554685,
+      "eligible": true
+    },
+    {
+      "source": "urlphish",
+      "role": "fit",
+      "cross_source_duplicate_rows_removed": 5473,
+      "residual_overlap_rows_removed": 0,
+      "ordered_index_sha256": "5bc2c8d7dbfebacc26206070b1fd36191b15723e4a8f59c537f197e1e63d313c",
+      "rows": 88646,
+      "domains": 71286,
+      "benign_rows": 74573,
+      "benign_domains": 65769,
+      "benign_largest_domain_share": 0.0028696713287651027,
+      "phishing_rows": 14073,
+      "phishing_domains": 5528,
+      "phishing_largest_domain_share": 0.17359482697363746,
+      "eligible": true
+    },
+    {
+      "source": "urlphish",
+      "role": "calibration",
+      "cross_source_duplicate_rows_removed": 5473,
+      "residual_overlap_rows_removed": 0,
+      "ordered_index_sha256": "74295d942bdd4200603cf5581c1eb34d3f16cba77f97d6aa5287569b1387ba3e",
+      "rows": 20968,
+      "domains": 17629,
+      "benign_rows": 18505,
+      "benign_domains": 16247,
+      "benign_largest_domain_share": 0.00524182653336936,
+      "phishing_rows": 2463,
+      "phishing_domains": 1386,
+      "phishing_largest_domain_share": 0.08607389362565976,
+      "eligible": true
+    },
+    {
+      "source": "wangchuk",
+      "role": "primary_test",
+      "cross_source_duplicate_rows_removed": 0,
+      "residual_overlap_rows_removed": 66019,
+      "ordered_index_sha256": "cce261a29dab9a7383c4f01736fc92d7126f9b5dc0545902c6142ceb8ae25dbb",
+      "rows": 62111,
+      "domains": 19181,
+      "benign_rows": 39217,
+      "benign_domains": 794,
+      "benign_largest_domain_share": 0.007649743733584925,
+      "phishing_rows": 22894,
+      "phishing_domains": 18391,
+      "phishing_largest_domain_share": 0.007993360705861798,
+      "eligible": true
+    }
+  ],
+  "target_overlap": [
+    {
+      "reference": "phiusiil",
+      "target_clean_rows": 128130,
+      "domain_overlap_rows": 50363,
+      "key_overlap_rows": 4083,
+      "loose_key_overlap_rows": 4331,
+      "any_overlap_rows": 50365
+    },
+    {
+      "reference": "phishstorm",
+      "target_clean_rows": 128130,
+      "domain_overlap_rows": 28082,
+      "key_overlap_rows": 0,
+      "loose_key_overlap_rows": 11,
+      "any_overlap_rows": 28082
+    },
+    {
+      "reference": "urlphish",
+      "target_clean_rows": 128130,
+      "domain_overlap_rows": 35583,
+      "key_overlap_rows": 42,
+      "loose_key_overlap_rows": 139,
+      "any_overlap_rows": 35585
+    },
+    {
+      "reference": "union",
+      "target_clean_rows": 128130,
+      "domain_overlap_rows": 66017,
+      "key_overlap_rows": 4117,
+      "loose_key_overlap_rows": 4438,
+      "any_overlap_rows": 66019
+    }
+  ],
+  "structure_shares": [
+    {
+      "dataset": "phiusiil",
+      "role": "cleaned",
+      "class": "legitimate",
+      "https": 1.0,
+      "www": 1.0,
+      "has_path": 0.0
+    },
+    {
+      "dataset": "phiusiil",
+      "role": "cleaned",
+      "class": "phishing",
+      "https": 0.4852219456855278,
+      "www": 0.41590452487330953,
+      "has_path": 0.27259188181554667
+    },
+    {
+      "dataset": "phishstorm",
+      "role": "cleaned",
+      "class": "legitimate",
+      "https": 0.0,
+      "www": 0.6278614426461705,
+      "has_path": 0.9965423149826075
+    },
+    {
+      "dataset": "phishstorm",
+      "role": "cleaned",
+      "class": "phishing",
+      "https": 0.0,
+      "www": 0.2732617747368862,
+      "has_path": 0.9152595568388676
+    },
+    {
+      "dataset": "urlphish",
+      "role": "cleaned",
+      "class": "legitimate",
+      "https": 0.3490522000324728,
+      "www": 0.7589909076148725,
+      "has_path": 0.23433187205715214
+    },
+    {
+      "dataset": "urlphish",
+      "role": "cleaned",
+      "class": "phishing",
+      "https": 0.9154325092184006,
+      "www": 0.025327933264825003,
+      "has_path": 0.5601160611739104
+    },
+    {
+      "dataset": "wangchuk",
+      "role": "cleaned",
+      "class": "legitimate",
+      "https": 0.8754746856675121,
+      "www": 0.4741623391436201,
+      "has_path": 0.9077868577486146
+    },
+    {
+      "dataset": "wangchuk",
+      "role": "cleaned",
+      "class": "phishing",
+      "https": 0.8929430857910348,
+      "www": 0.030891488051933515,
+      "has_path": 0.5396869811778312
+    },
+    {
+      "dataset": "phiusiil",
+      "role": "fit",
+      "class": "legitimate",
+      "https": 1.0,
+      "www": 1.0,
+      "has_path": 0.0
+    },
+    {
+      "dataset": "phiusiil",
+      "role": "fit",
+      "class": "phishing",
+      "https": 0.47767413910226264,
+      "www": 0.4204682029576214,
+      "has_path": 0.28154883210534565
+    },
+    {
+      "dataset": "phishstorm",
+      "role": "fit",
+      "class": "legitimate",
+      "https": 0.0,
+      "www": 0.622051282051282,
+      "has_path": 0.9961794871794872
+    },
+    {
+      "dataset": "phishstorm",
+      "role": "fit",
+      "class": "phishing",
+      "https": 0.0,
+      "www": 0.2896485710378778,
+      "has_path": 0.9097771092574867
+    },
+    {
+      "dataset": "urlphish",
+      "role": "fit",
+      "class": "legitimate",
+      "https": 0.3416518042723238,
+      "www": 0.7485282877180749,
+      "has_path": 0.2476365440575007
+    },
+    {
+      "dataset": "urlphish",
+      "role": "fit",
+      "class": "phishing",
+      "https": 0.9199175726568607,
+      "www": 0.0257940737582605,
+      "has_path": 0.5535422440133589
+    },
+    {
+      "dataset": "phiusiil",
+      "role": "calibration",
+      "class": "legitimate",
+      "https": 1.0,
+      "www": 1.0,
+      "has_path": 0.0
+    },
+    {
+      "dataset": "phiusiil",
+      "role": "calibration",
+      "class": "phishing",
+      "https": 0.5100502512562815,
+      "www": 0.400860233370241,
+      "has_path": 0.24333532067115238
+    },
+    {
+      "dataset": "phishstorm",
+      "role": "calibration",
+      "class": "legitimate",
+      "https": 0.0,
+      "www": 0.6525461418723594,
+      "has_path": 0.9982210362463865
+    },
+    {
+      "dataset": "phishstorm",
+      "role": "calibration",
+      "class": "phishing",
+      "https": 0.0,
+      "www": 0.21989668685429284,
+      "has_path": 0.9331136444602779
+    },
+    {
+      "dataset": "urlphish",
+      "role": "calibration",
+      "class": "legitimate",
+      "https": 0.34455552553363955,
+      "www": 0.7505539043501757,
+      "has_path": 0.24917589840583626
+    },
+    {
+      "dataset": "urlphish",
+      "role": "calibration",
+      "class": "phishing",
+      "https": 0.8911896061713358,
+      "www": 0.020706455542021926,
+      "has_path": 0.5980511571254568
+    },
+    {
+      "dataset": "wangchuk",
+      "role": "primary_test",
+      "class": "legitimate",
+      "https": 0.867378942805416,
+      "www": 0.3501797689777392,
+      "has_path": 0.9061631435346916
+    },
+    {
+      "dataset": "wangchuk",
+      "role": "primary_test",
+      "class": "phishing",
+      "https": 0.8365510614134708,
+      "www": 0.053594828339302875,
+      "has_path": 0.41347077836987856
+    }
+  ],
+  "eligible": true,
+  "training_run": false,
+  "predictions_run": false
+}

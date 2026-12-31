@@ -1,0 +1,259 @@
+{
+  "phase": "13",
+  "status": "aggregate_consistency_verified",
+  "external_cohort": {
+    "subset": "primary_test",
+    "rows": 17393,
+    "domains": 17076,
+    "ordered_worksheet_row_sha256": "227f0b8e4dd89e221c450d1dedb34851e1c1385eeec8ce3803a6e331fd92d5ea",
+    "benign_rows": 13466,
+    "benign_domains": 13466,
+    "benign_largest_domain_share": 7.42611020347542e-05,
+    "benign_largest_1pct_domain_share": 0.010025248774691816,
+    "phishing_rows": 3927,
+    "phishing_domains": 3612,
+    "phishing_largest_domain_share": 0.002291825821237586,
+    "phishing_largest_1pct_domain_share": 0.029539088362617774,
+    "eligible": true
+  },
+  "comparison": [
+    {
+      "model": "host_rf",
+      "threshold": 0.6141367461205752,
+      "rows": 17393,
+      "phishing_rows": 3927,
+      "tn": 12620,
+      "fp": 846,
+      "fn": 1471,
+      "tp": 2456,
+      "accuracy": 0.8667854884148796,
+      "precision": 0.7437916414294367,
+      "recall": 0.6254138018843901,
+      "f1": 0.6794854060035966,
+      "fpr": 0.06282489232140205,
+      "balanced_accuracy": 0.781294454781494,
+      "roc_auc": 0.8379918984863026,
+      "average_precision": 0.7565626412204759,
+      "equal_domain_fpr": 0.06282489232140205,
+      "equal_domain_recall": 0.6432724252491694
+    },
+    {
+      "model": "host_hybrid_lr",
+      "threshold": 0.3420234316295786,
+      "rows": 17393,
+      "phishing_rows": 3927,
+      "tn": 10308,
+      "fp": 3158,
+      "fn": 770,
+      "tp": 3157,
+      "accuracy": 0.7741620192031277,
+      "precision": 0.4999208234362629,
+      "recall": 0.803921568627451,
+      "f1": 0.616481156024214,
+      "fpr": 0.23451656022575376,
+      "balanced_accuracy": 0.7847025042008486,
+      "roc_auc": 0.8735120028595535,
+      "average_precision": 0.7872888832703998,
+      "equal_domain_fpr": 0.23451656022575376,
+      "equal_domain_recall": 0.8154761904761905
+    }
+  ],
+  "calibration": [
+    {
+      "model": "host_rf",
+      "threshold": 0.6141367461205752,
+      "rows": 20541,
+      "phishing_rows": 15772,
+      "tn": 4531,
+      "fp": 238,
+      "fn": 6855,
+      "tp": 8917,
+      "accuracy": 0.654690618762475,
+      "precision": 0.97400327689787,
+      "recall": 0.565369008369262,
+      "f1": 0.7154491114053035,
+      "fpr": 0.04990564059551269,
+      "balanced_accuracy": 0.7577316838868746,
+      "roc_auc": 0.8370923051257734,
+      "average_precision": 0.9496120039176719
+    },
+    {
+      "model": "host_hybrid_lr",
+      "threshold": 0.3420234316295786,
+      "rows": 20541,
+      "phishing_rows": 15772,
+      "tn": 4531,
+      "fp": 238,
+      "fn": 1580,
+      "tp": 14192,
+      "accuracy": 0.9114940850007303,
+      "precision": 0.9835065835065835,
+      "recall": 0.8998224702003551,
+      "f1": 0.9398053109065625,
+      "fpr": 0.04990564059551269,
+      "balanced_accuracy": 0.9249584148024211,
+      "roc_auc": 0.9672002753432258,
+      "average_precision": 0.9903861266729009
+    }
+  ],
+  "intervals": [
+    {
+      "model": "host_rf",
+      "metric": "url_fpr",
+      "estimate": 0.06282489232140205,
+      "lower_95": 0.05877107253430421,
+      "upper_95": 0.06701312113846478
+    },
+    {
+      "model": "host_rf",
+      "metric": "url_recall",
+      "estimate": 0.6254138018843901,
+      "lower_95": 0.6083454007632112,
+      "upper_95": 0.6419278847727868
+    },
+    {
+      "model": "host_rf",
+      "metric": "domain_fpr",
+      "estimate": 0.06282489232140205,
+      "lower_95": 0.05877107253430421,
+      "upper_95": 0.06701312113846478
+    },
+    {
+      "model": "host_rf",
+      "metric": "domain_recall",
+      "estimate": 0.6432724252491694,
+      "lower_95": 0.6273805821679672,
+      "upper_95": 0.6585833932867858
+    },
+    {
+      "model": "host_hybrid_lr",
+      "metric": "url_fpr",
+      "estimate": 0.23451656022575376,
+      "lower_95": 0.2272892948173322,
+      "upper_95": 0.2416611102247204
+    },
+    {
+      "model": "host_hybrid_lr",
+      "metric": "url_recall",
+      "estimate": 0.803921568627451,
+      "lower_95": 0.789528201269765,
+      "upper_95": 0.8180205421691245
+    },
+    {
+      "model": "host_hybrid_lr",
+      "metric": "domain_fpr",
+      "estimate": 0.23451656022575376,
+      "lower_95": 0.2272892948173322,
+      "upper_95": 0.2416611102247204
+    },
+    {
+      "model": "host_hybrid_lr",
+      "metric": "domain_recall",
+      "estimate": 0.8154761904761905,
+      "lower_95": 0.8027676025294215,
+      "upper_95": 0.8279017104036746
+    }
+  ],
+  "paired_differences": [
+    {
+      "metric": "url_fpr",
+      "estimate": 0.1716916679043517,
+      "lower_95": 0.1637233623350274,
+      "upper_95": 0.17943621253537914
+    },
+    {
+      "metric": "url_recall",
+      "estimate": 0.1785077667430609,
+      "lower_95": 0.1635200906556709,
+      "upper_95": 0.19401840972621606
+    },
+    {
+      "metric": "domain_fpr",
+      "estimate": 0.1716916679043517,
+      "lower_95": 0.1637233623350274,
+      "upper_95": 0.17943621253537914
+    },
+    {
+      "metric": "domain_recall",
+      "estimate": 0.17220376522702108,
+      "lower_95": 0.15842130319678016,
+      "upper_95": 0.185960582678306
+    }
+  ],
+  "operating_point_tradeoff": {
+    "net_additional_true_positives": 701,
+    "net_additional_false_positives": 2312,
+    "net_fewer_false_negatives": 701,
+    "false_positive_rate_increase_pp": 17.16916679043517,
+    "recall_increase_pp": 17.85077667430609,
+    "false_alarms_per_1000_benign": {
+      "host_rf": 62.824892321402054,
+      "host_hybrid_lr": 234.51656022575375
+    }
+  },
+  "prespecified_checks": {
+    "adequate_bootstrap": true,
+    "both_observed_fpr_at_most_0_05": false,
+    "candidate_fpr_upper_95_at_most_0_05": false,
+    "url_recall_gain_at_least_0_02": true,
+    "url_recall_gain_lower_95_above_zero": true,
+    "no_observed_equal_domain_recall_loss": true
+  },
+  "success_criterion_met": false,
+  "collection_structure_warning": true,
+  "structure_differences": {
+    "https_share": 0.12426788897377128,
+    "www_share": 0.07659003004142398,
+    "nonroot_path_share": 0.42908072319837026,
+    "query_share": 0.08505220269926152
+  },
+  "provenance": {
+    "initial": {
+      "code_sha256": "9146b4476cab8114d40d3fddbaf3bb9a88626111338c539bfb45862596449608",
+      "protocol_sha256": "d519e60f326306dbe4cc99e05803e591664a549cb0f61c49350221a967f27852",
+      "pin_sha256": "11720e280143b0b8c6e0411f9eb55a2f364a61795ede82206a7d649aa8861044"
+    },
+    "evaluation_manifest_sha256": "4fb9ea6f5348b825042cc73751985d9e95ed1e8b7d24653a09bd5e1dd3d7e5ef",
+    "evaluation_primary_sha256": "bb86ee9428d9d5c8840923bf77b37b48ec6b283f93f0481df5b7570bd57bf061",
+    "evaluation_freeze_sha256": "11a066bfc091115a4e58acb258ad3952346f76906f03de6a19cd156e47b98c08",
+    "evaluation_output_sha256": {
+      "bootstrap_intervals.csv": "23ecf4ddf37aa3af3c2a91f77cadb1f5651071fd636d73bf6ab44dae68d48ad9",
+      "calibration_metrics.csv": "d8c64df357ef21b068d14172c4ac06fc934f3d9bfe25570fc4c331e9fc690486",
+      "comparison.png": "d9c6b76e194d0bb56dc6fa149b12d46e6d92a133487decae027573660dfe2eb3",
+      "external_metrics.csv": "5eeb6502b0c93213889eea8521225f1004e866d007318544ce202582cdd68033",
+      "freeze_before_external.json": "11a066bfc091115a4e58acb258ad3952346f76906f03de6a19cd156e47b98c08",
+      "paired_differences.csv": "1541ba8c7172362c973a4643a00c5dfd95590c5a37b56c0dbb492fef0ec0a3f8",
+      "primary_result.json": "bb86ee9428d9d5c8840923bf77b37b48ec6b283f93f0481df5b7570bd57bf061"
+    },
+    "external_audit_sha256": "b7323dfac3e58686b9d2e39f8298af0fa79032677708fc302692e9566424d851",
+    "external_audit_manifest_sha256": "485cdf47db3f6d66de00df94b6f37855da55748cb0d8e40b87e155b349055d49",
+    "phase12a_screen_manifest_sha256": "b825751132fb8ff0b9e1e142b026d670625438d4e7d7a90354160e97fd6d22c5",
+    "addendum_sha256": "daf912f3721dba5328fdfadcb74473962ad15be83d680b18aee7309ecbaf3665",
+    "external_cohort_membership_sha256": "227f0b8e4dd89e221c450d1dedb34851e1c1385eeec8ce3803a6e331fd92d5ea",
+    "prior_evaluation_pin": {
+      "code_sha256": "45d81b9e3a6b5edc453700b6da86f7edd6f306ae4a656535e0d79d7ce15701c8",
+      "protocol_sha256": "7bb79708ab9e1805f6ac58a7fa2d873135f10abd3f823e5b5597d5a6fba0a6b2",
+      "pin_sha256": "2e1732b843359c68766f214415d6b94e08a9a996aa3d6cebfb796ceeacfef728"
+    },
+    "phase13_aggregate_only": true,
+    "raw_source_replay": false,
+    "independent_peer_review": false
+  },
+  "conclusions": [
+    "Hybrid LR yielded higher URL and equal-domain phishing recall and higher ROC-AUC.",
+    "Both observed false-positive rates exceeded the prespecified 5% target; hybrid also failed the upper-interval requirement.",
+    "The paired recall gain interval excluded zero, but the joint constrained-improvement criterion was not met.",
+    "Higher AUC does not establish improved operating performance at the frozen thresholds."
+  ],
+  "limitations": [
+    "Conditional domain-cluster intervals reflect only this selected cohort and fitted models, not retraining variation or future populations.",
+    "Source collection structure differs by class, including a 42.91 percentage-point path-share contrast; hostname-only models may still reflect source bias.",
+    "Previously encountered domains and URL keys were excluded, but content, feed and campaign overlap may remain.",
+    "External dataset release date does not establish independent chronological validation.",
+    "Aggregate integrity checks cannot independently reconstruct raw scores, AUC, bootstrap draws, or model fitting; no raw data or model binaries were loaded.",
+    "No deployment guarantee, no external threshold tuning, and no claim of independent peer review."
+  ],
+  "raw_datasets_loaded": false,
+  "training_run": false,
+  "predictions_run": false
+}

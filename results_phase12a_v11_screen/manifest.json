@@ -1,0 +1,124 @@
+{
+  "phase": "12A-v1.1-screen",
+  "code_sha256": "10b382f17ceb61cca1102175da432b4b29299f27cbf84ce94df05b485acb9c1f",
+  "protocol_sha256": "026e68a7877dadb1efe35a8c86f3500ce8b5888cf3e1fd0e886b4b62759a7bb0",
+  "pin_sha256": "bc9232541511cb66d8b9d641caabfcf1a950591b92985f6ac3f2ac488e5d3135",
+  "original_audit_sha256": "f08da914dcf859fa65deb43c45aa0aad58f75fd7909f50d4511ad8431a99d00c",
+  "phase11_2_manifest_sha256": "1080dd6440d6ee189c26f179a9b90215b09af594baa68b9ee6b13bcaf7ba0e65",
+  "audit_sha256": "e8006d0b3b9f93213d571708a3e5022c5b2afe3a7488b9a34b3036f3c8538d22",
+  "freeze_sha256": "f951ff156b6a2d9211a51c2c219957f974e74ff8ce75d0b9087f63da1afa237b",
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "tldextract": "5.4.0"
+  },
+  "release": {
+    "repo": "phreshphish/phreshphish",
+    "tag": "v1.0.1",
+    "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+    "source_counts": {
+      "train": {
+        "benign": 276729,
+        "phish": 221526
+      },
+      "test": {
+        "benign": 91260,
+        "phish": 76800
+      }
+    },
+    "download_manifest_sha256": "76470d9099cbfdcb294cf2cf721e3fff74047f2a37dc32709496a22ea45018aa",
+    "metadata_sha256": "91829a54aa0a5cc20532927a59e0f2516a4ac90dad9ea101d843ce6f1e88eeb0"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "tldextract": "5.4.0",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  },
+  "cohorts": [
+    {
+      "role": "inner_fit",
+      "start": "2024-07-02",
+      "end": "2024-08-31",
+      "ordered_row_index_sha256": "278946b684c1306365b8b2f3a8997233d30e2903cd309f7d1c436988ab5495b0",
+      "rows": 150148,
+      "domains": 67055,
+      "benign_rows": 83698,
+      "benign_domains": 38820,
+      "benign_largest_domain_share": 0.03973810604793424,
+      "phishing_rows": 66450,
+      "phishing_domains": 28317,
+      "phishing_largest_domain_share": 0.13730624529721594,
+      "eligible": true
+    },
+    {
+      "role": "inner_calibration",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "ordered_row_index_sha256": "571d067ccf495210781c22a0fd151ef82c8a75550144a0a8591388c4390496cc",
+      "rows": 20254,
+      "domains": 17978,
+      "benign_rows": 13745,
+      "benign_domains": 12470,
+      "benign_largest_domain_share": 0.0008002910149145144,
+      "phishing_rows": 6509,
+      "phishing_domains": 5510,
+      "phishing_largest_domain_share": 0.01060070671378092,
+      "eligible": true
+    },
+    {
+      "role": "inner_selection",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "ordered_row_index_sha256": "8f40896139150dacf35e9fb7df14382da124fd93d21e4e4e5e658d823c41ad51",
+      "rows": 20984,
+      "domains": 18038,
+      "benign_rows": 13742,
+      "benign_domains": 12412,
+      "benign_largest_domain_share": 0.0008732353369233009,
+      "phishing_rows": 7242,
+      "phishing_domains": 5627,
+      "phishing_largest_domain_share": 0.011737089201877934,
+      "eligible": true
+    }
+  ],
+  "candidate_order": [
+    "host_rf",
+    "normalized_full_rf",
+    "host_char_lr",
+    "host_hybrid_lr"
+  ],
+  "external_target": {
+    "name": "Phishing and Legitimate Websites Dataset",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.21379702",
+    "release_date": "2026-07-15",
+    "status": "designated_before_screening_conditional_on_unscored_audit",
+    "temporal_independence_claim": false
+  },
+  "seed": 42,
+  "training_run": true,
+  "selection_predictions_run": true,
+  "ranking_thresholds_not_operating": true,
+  "historical_tests_scored": false,
+  "october_used_for_selection": false,
+  "test_predictions_run": false,
+  "model_binaries_retained": false,
+  "raw_scores_retained": false,
+  "embedded_urls_visited": false,
+  "outputs_sha256": {
+    "calibration_metrics.csv": "f6216065af6ffe7657f70f55ff123f15a6171f2321dff18b4d112a0daae1a529",
+    "candidate_comparison.csv": "842917383054cbbaa19e30731002b6617e907c4465d51762aa198cba36c3d9a6",
+    "comparison.png": "b303f1bfce3d8ad498a7027ca3808af8f2e54ea0f8f63e822af5dd01d7ebcd78",
+    "freeze_before_selection.json": "f951ff156b6a2d9211a51c2c219957f974e74ff8ce75d0b9087f63da1afa237b",
+    "primary_result.json": "a0a2ccb9b753e505579b4c6148798b5d88625d61b617e4159dfaeb934929657e",
+    "selection_metrics.csv": "8aed3a7d1da18665df9d299112d8396de086a9bb6cf7fb963a88a8087e4a2b0f"
+  }
+}

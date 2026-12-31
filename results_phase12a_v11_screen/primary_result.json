@@ -1,0 +1,65 @@
+{
+  "provisional_candidate": "host_hybrid_lr",
+  "baseline": "host_rf",
+  "status": "candidate_for_future_validation",
+  "primary_policy": "ranking_only_selection_cap",
+  "ranking_threshold_is_operating_threshold": false,
+  "selection_rule": "Both models capped at URL FPR 0.05 on selection; >=0.02 absolute URL recall gain and no equal-domain recall loss; rank by max URL recall, max domain recall, min URL FPR, fixed order.",
+  "minimum_url_recall_gain": 0.02,
+  "candidate_comparison": [
+    {
+      "candidate": "host_rf",
+      "ranking_url_fpr": 0.0499199534274487,
+      "ranking_url_recall": 0.7246616956641811,
+      "ranking_domain_fpr": 0.04967638844129337,
+      "ranking_domain_recall": 0.751877029468265,
+      "url_recall_gain": 0.0,
+      "domain_recall_gain": 0.0,
+      "qualifies": false
+    },
+    {
+      "candidate": "normalized_full_rf",
+      "ranking_url_fpr": 0.049992723038858974,
+      "ranking_url_recall": 0.7387462027064347,
+      "ranking_domain_fpr": 0.052563379525190676,
+      "ranking_domain_recall": 0.7928995602925981,
+      "url_recall_gain": 0.014084507042253502,
+      "domain_recall_gain": 0.04102253082433316,
+      "qualifies": false
+    },
+    {
+      "candidate": "host_char_lr",
+      "ranking_url_fpr": 0.049992723038858974,
+      "ranking_url_recall": 0.8969897818282242,
+      "ranking_domain_fpr": 0.0507371898163068,
+      "ranking_domain_recall": 0.8836833323460301,
+      "url_recall_gain": 0.17232808616404305,
+      "domain_recall_gain": 0.13180630287776518,
+      "qualifies": true
+    },
+    {
+      "candidate": "host_hybrid_lr",
+      "ranking_url_fpr": 0.049992723038858974,
+      "ranking_url_recall": 0.9029273681303507,
+      "ranking_domain_fpr": 0.050985605328177024,
+      "ranking_domain_recall": 0.8908832415141283,
+      "url_recall_gain": 0.17826567246616953,
+      "domain_recall_gain": 0.1390062120458634,
+      "qualifies": true
+    }
+  ],
+  "phase": "12A-v1.1-screen",
+  "scope": "exploratory contemporaneous development screening",
+  "historical_tests_scored": false,
+  "october_used_for_selection": false,
+  "independent_new_test": false,
+  "external_target": {
+    "name": "Phishing and Legitimate Websites Dataset",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.21379702",
+    "release_date": "2026-07-15",
+    "status": "designated_before_screening_conditional_on_unscored_audit",
+    "temporal_independence_claim": false
+  },
+  "interpretation": "Optimistic selection metrics. No independent or deployment performance; ties may make realized FPRs lower than and unequal to the cap."
+}

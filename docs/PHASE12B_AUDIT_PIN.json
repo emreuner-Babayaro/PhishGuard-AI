@@ -1,0 +1,25 @@
+{
+  "phase": "12B-audit",
+  "code_sha256": "d247f7603502b7c939b46d987b89e85b9a9663be189f094753e4a86c4a103e9d",
+  "protocol_sha256": "db175e83230447a1b95c5edf045b1770b2bdb4f7b308571d43fd0c96e605e736",
+  "xlsx_inspection_sha256": "60624407469196baff9b18fb9f352f4273afb52f3322d84c9394da61ebf17982",
+  "workbook_sha256": "8d31dd0b56aab1f72c2423dd8a12ea5e42501b49164f495f27a03b0901dd450d",
+  "xlsx_pin": {
+    "code_sha256": "abe605c89b29850cbfd435e7092d31bc8a5867417d531ac1f66394f0e858e0f7",
+    "protocol_sha256": "9dfa1f3359ecee0c295b7b758b4225b29f0d0cd1b1c814ffe3cf676f5cdb3a12",
+    "pin_sha256": "987d370de72f7a3dfd3316d32748adf475f52b0d6e284d69103c255fd5c16737"
+  },
+  "historical_metadata_sha256": "91829a54aa0a5cc20532927a59e0f2516a4ac90dad9ea101d843ce6f1e88eeb0",
+  "historical_download_manifest_sha256": "76470d9099cbfdcb294cf2cf721e3fff74047f2a37dc32709496a22ea45018aa",
+  "helper_sha256": {
+    "phase5.py": "6f042d18e77e0ffe3cfc8465a2fe44c71c695a33c46f52060b8e4f68df0960e2",
+    "phase9.py": "20ff0239a519979abddf7ffb3f963ae65a1fd68c58b464efdd6077ce224916a3",
+    "phase7_audit.py": "8df97abe692fe923d12c5708d3a0a15d1e84cfa3d5140e40ba7b520b2e87e50c",
+    "phishstorm_input.py": "0a755ac2e33f6715d35e02d5a66e1dc08980594d3e8fe3fa85aa32482bd0c2ca",
+    "phase11.py": "25cafd41365d07955c1d38abed6bcaf046e40aa5e7bdcdcd99b7c57543dceae3",
+    "phase9_download.py": "76655155e6044060cdcafa68ec78ba969d52b03e899a071fc71c64c9bc77037b",
+    "features.py": "e79cc8da4deea028b790c5da553b1c6dd55211d85c6a2b8d1c6ab7a1e9ffcab0",
+    "data.py": "d57bf485b6c9dfadca9b1df5daaa2967b2bbaf355e007615a99dd38f8c47e18f",
+    "phishstorm.py": "f4b0dc84124841a91543fefdc7212ed688f7e53eb9ef7ede031c0bceb0313c72"
+  }
+}

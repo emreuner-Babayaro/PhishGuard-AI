@@ -1,0 +1,177 @@
+{
+  "phase": "12A-v1.1-audit",
+  "protocol_version": "1.1",
+  "reviewed_execution": {
+    "code_sha256": "10b382f17ceb61cca1102175da432b4b29299f27cbf84ce94df05b485acb9c1f",
+    "protocol_sha256": "026e68a7877dadb1efe35a8c86f3500ce8b5888cf3e1fd0e886b4b62759a7bb0",
+    "pin_sha256": "bc9232541511cb66d8b9d641caabfcf1a950591b92985f6ac3f2ac488e5d3135"
+  },
+  "original_audit_sha256": "f08da914dcf859fa65deb43c45aa0aad58f75fd7909f50d4511ad8431a99d00c",
+  "phase11_2_manifest_sha256": "1080dd6440d6ee189c26f179a9b90215b09af594baa68b9ee6b13bcaf7ba0e65",
+  "release": {
+    "repo": "phreshphish/phreshphish",
+    "tag": "v1.0.1",
+    "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+    "source_counts": {
+      "train": {
+        "benign": 276729,
+        "phish": 221526
+      },
+      "test": {
+        "benign": 91260,
+        "phish": 76800
+      }
+    },
+    "download_manifest_sha256": "76470d9099cbfdcb294cf2cf721e3fff74047f2a37dc32709496a22ea45018aa",
+    "metadata_sha256": "91829a54aa0a5cc20532927a59e0f2516a4ac90dad9ea101d843ce6f1e88eeb0"
+  },
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "tldextract": "5.4.0"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "tldextract": "5.4.0",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  },
+  "partition": {
+    "original_fit_rows": 250892,
+    "september_rows": 100744,
+    "september_overlap_removed": 59506,
+    "selection_residual_overlap_removed": 0
+  },
+  "cohorts": [
+    {
+      "role": "inner_fit",
+      "start": "2024-07-02",
+      "end": "2024-08-31",
+      "ordered_row_index_sha256": "278946b684c1306365b8b2f3a8997233d30e2903cd309f7d1c436988ab5495b0",
+      "rows": 150148,
+      "domains": 67055,
+      "benign_rows": 83698,
+      "benign_domains": 38820,
+      "benign_largest_domain_share": 0.03973810604793424,
+      "phishing_rows": 66450,
+      "phishing_domains": 28317,
+      "phishing_largest_domain_share": 0.13730624529721594,
+      "eligible": true
+    },
+    {
+      "role": "inner_calibration",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "ordered_row_index_sha256": "571d067ccf495210781c22a0fd151ef82c8a75550144a0a8591388c4390496cc",
+      "rows": 20254,
+      "domains": 17978,
+      "benign_rows": 13745,
+      "benign_domains": 12470,
+      "benign_largest_domain_share": 0.0008002910149145144,
+      "phishing_rows": 6509,
+      "phishing_domains": 5510,
+      "phishing_largest_domain_share": 0.01060070671378092,
+      "eligible": true
+    },
+    {
+      "role": "inner_selection",
+      "start": "2024-09-01",
+      "end": "2024-09-30",
+      "ordered_row_index_sha256": "8f40896139150dacf35e9fb7df14382da124fd93d21e4e4e5e658d823c41ad51",
+      "rows": 20984,
+      "domains": 18038,
+      "benign_rows": 13742,
+      "benign_domains": 12412,
+      "benign_largest_domain_share": 0.0008732353369233009,
+      "phishing_rows": 7242,
+      "phishing_domains": 5627,
+      "phishing_largest_domain_share": 0.011737089201877934,
+      "eligible": true
+    }
+  ],
+  "structure_shares": [
+    {
+      "role": "inner_fit",
+      "label": "benign",
+      "rows": 83698,
+      "https_share": 0.9935482329326866,
+      "www_share": 0.5649358407608306,
+      "nonroot_path_share": 0.9245262730292241,
+      "query_share": 0.00019116346866113887
+    },
+    {
+      "role": "inner_fit",
+      "label": "phishing",
+      "rows": 66450,
+      "https_share": 0.9173965387509405,
+      "www_share": 0.019142212189616252,
+      "nonroot_path_share": 0.6061399548532731,
+      "query_share": 0.07965387509405568
+    },
+    {
+      "role": "inner_calibration",
+      "label": "benign",
+      "rows": 13745,
+      "https_share": 0.9861040378319389,
+      "www_share": 0.5645689341578756,
+      "nonroot_path_share": 0.8452528192069844,
+      "query_share": 0.0
+    },
+    {
+      "role": "inner_calibration",
+      "label": "phishing",
+      "rows": 6509,
+      "https_share": 0.8437548010447073,
+      "www_share": 0.028114917806114612,
+      "nonroot_path_share": 0.3624212628667998,
+      "query_share": 0.04286372714702719
+    },
+    {
+      "role": "inner_selection",
+      "label": "benign",
+      "rows": 13742,
+      "https_share": 0.9855188473293552,
+      "www_share": 0.55290350749527,
+      "nonroot_path_share": 0.8390336195604715,
+      "query_share": 0.0
+    },
+    {
+      "role": "inner_selection",
+      "label": "phishing",
+      "rows": 7242,
+      "https_share": 0.8487986743993372,
+      "www_share": 0.024855012427506214,
+      "nonroot_path_share": 0.416045291355979,
+      "query_share": 0.03907760287213477
+    }
+  ],
+  "eligible": true,
+  "external_target": {
+    "name": "Phishing and Legitimate Websites Dataset",
+    "version": "1.0",
+    "doi": "10.5281/zenodo.21379702",
+    "release_date": "2026-07-15",
+    "status": "designated_before_screening_conditional_on_unscored_audit",
+    "temporal_independence_claim": false
+  },
+  "minimum_url_recall_gain": 0.02,
+  "candidate_order": [
+    "host_rf",
+    "normalized_full_rf",
+    "host_char_lr",
+    "host_hybrid_lr"
+  ],
+  "ranking_fpr_cap": 0.05,
+  "original_candidate_history_known": true,
+  "training_run": false,
+  "predictions_run": false,
+  "october_used_for_selection": false,
+  "historical_tests_scored": false
+}

@@ -1,0 +1,67 @@
+{
+  "primary_representation": "host_lexical",
+  "primary_policy": "worst_source_cap",
+  "target_rows": 62111,
+  "target_domains": 19181,
+  "bootstrap_draws": 2000,
+  "valid_draws": 2000,
+  "discarded_draws": 0,
+  "primary": {
+    "fpr": {
+      "estimate": 0.2637376647882296,
+      "lower_95": 0.21065817729841582,
+      "upper_95": 0.31996666447461813
+    },
+    "recall": {
+      "estimate": 0.6041757665763956,
+      "lower_95": 0.5877086050666628,
+      "upper_95": 0.6200218425909805
+    },
+    "f1": {
+      "estimate": 0.5877329027597782,
+      "lower_95": 0.5576791983352989,
+      "upper_95": 0.618980431994726
+    },
+    "precision": {
+      "estimate": 0.5721613236814891,
+      "lower_95": 0.5201689678735386,
+      "upper_95": 0.6319425107339056
+    },
+    "balanced_accuracy": {
+      "estimate": 0.6702190508940831,
+      "lower_95": 0.6414062746627208,
+      "upper_95": 0.6973939510398224
+    }
+  },
+  "primary_minus_fixed": {
+    "fpr": {
+      "estimate": -0.13285054950659153,
+      "lower_95": -0.18051308771012825,
+      "upper_95": -0.09104468869225348
+    },
+    "recall": {
+      "estimate": -0.1170175591858128,
+      "lower_95": -0.1335693122386419,
+      "upper_95": -0.1061246473519723
+    },
+    "f1": {
+      "estimate": -0.01312593489806968,
+      "lower_95": -0.035622790938826775,
+      "upper_95": 0.009224093671322351
+    },
+    "precision": {
+      "estimate": 0.05722245142600002,
+      "lower_95": 0.02576918916096645,
+      "upper_95": 0.09379104527646472
+    },
+    "balanced_accuracy": {
+      "estimate": 0.007916495160389503,
+      "lower_95": -0.013916371197764944,
+      "upper_95": 0.03227442674408873
+    }
+  },
+  "reference_fpr": 0.05,
+  "external_fpr_point_meets_cap": false,
+  "external_fpr_interval_above_cap": true,
+  "interpretation": "Retrospective conditional cluster uncertainty; no new population or deployment guarantee."
+}

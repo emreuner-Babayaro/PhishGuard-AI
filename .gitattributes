@@ -1,0 +1,4 @@
+# Hash-pinned experimental files must retain their original bytes.
+phishguard/** -text
+docs/** -text
+results*/** -text

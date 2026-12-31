@@ -1,0 +1,13 @@
+{
+  "phase": "12A-v1.1-audit",
+  "code_sha256": "10b382f17ceb61cca1102175da432b4b29299f27cbf84ce94df05b485acb9c1f",
+  "protocol_sha256": "026e68a7877dadb1efe35a8c86f3500ce8b5888cf3e1fd0e886b4b62759a7bb0",
+  "pin_sha256": "bc9232541511cb66d8b9d641caabfcf1a950591b92985f6ac3f2ac488e5d3135",
+  "original_audit_sha256": "f08da914dcf859fa65deb43c45aa0aad58f75fd7909f50d4511ad8431a99d00c",
+  "phase11_2_manifest_sha256": "1080dd6440d6ee189c26f179a9b90215b09af594baa68b9ee6b13bcaf7ba0e65",
+  "outputs_sha256": {
+    "audit.json": "e8006d0b3b9f93213d571708a3e5022c5b2afe3a7488b9a34b3036f3c8538d22",
+    "cohorts.csv": "2d6c8490d799d5381eadd923909ea5fb26e19e37386096ac8f9728ba0ae09184",
+    "structure_shares.csv": "ebad7aa1ed73434e4a6334ba21053f01b8e38d01423fdd641234cfd307d405e2"
+  }
+}

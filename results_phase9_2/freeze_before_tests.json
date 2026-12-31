@@ -1,0 +1,71 @@
+{
+  "models_frozen": true,
+  "test_predictions_run": false,
+  "fit_row_digest": "fab9da30f488a64d6831095ed79608787f0db8a6df2cccc49725b3465f5e8ac7",
+  "calibration_row_digest": "250bac418d25a3b68abd93017b5537ae206fd6209e571b3fca0577828493870e",
+  "forest_parameters": {
+    "n_estimators": 100,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": -1,
+    "class_balanced_sample_weights": true
+  },
+  "representations": {
+    "normalized_full": {
+      "features": [
+        "host_length",
+        "host_dots",
+        "host_hyphens",
+        "host_digit_ratio",
+        "subdomains",
+        "host_entropy",
+        "is_ip",
+        "punycode",
+        "content_length",
+        "path_length",
+        "path_depth",
+        "query_length",
+        "params",
+        "digits",
+        "percent",
+        "has_at",
+        "has_port"
+      ],
+      "thresholds": {
+        "fixed_0_5": 0.5,
+        "calibrated_cap": 0.6285367038516889
+      },
+      "fit_rows": 250892,
+      "calibration_rows": 20541,
+      "calibration_benign_rows": 4769
+    },
+    "host_lexical": {
+      "features": [
+        "host_length",
+        "host_dots",
+        "host_hyphens",
+        "host_digit_ratio",
+        "subdomains",
+        "host_entropy",
+        "is_ip",
+        "punycode",
+        "host_alnum_ratio",
+        "host_alpha_ratio",
+        "host_unique_ratio",
+        "host_longest_digit_run",
+        "host_longest_alpha_run",
+        "host_label_count",
+        "host_max_label_length",
+        "host_mean_label_length",
+        "host_underscore_count"
+      ],
+      "thresholds": {
+        "fixed_0_5": 0.5,
+        "calibrated_cap": 0.6141367461205752
+      },
+      "fit_rows": 250892,
+      "calibration_rows": 20541,
+      "calibration_benign_rows": 4769
+    }
+  }
+}

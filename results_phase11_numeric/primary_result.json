@@ -1,0 +1,67 @@
+{
+  "phase": "11D",
+  "scope": "calibration only; failed Phase 11 replay investigation",
+  "test_predictions_run": false,
+  "test_tuning": false,
+  "failure_evidence": {
+    "first_failed_freeze_sha256": "5524745ceef0a69fec929fc7151367dca0eb130ac06b9f1c1adf507c42047961",
+    "second_failed_freeze_sha256": "206ab4c876588c7d2fc13866e7ea9e5ea76c6cac9e714eb416d37f71155e2787",
+    "first_changed_calibration_thresholds": [
+      {
+        "seed": 42,
+        "difference": 1.1102230246251565e-16,
+        "one_float_step": true
+      },
+      {
+        "seed": 73,
+        "difference": 1.1102230246251565e-16,
+        "one_float_step": true
+      }
+    ],
+    "second_changed_calibration_thresholds": []
+  },
+  "same_forest_prediction_comparisons": {
+    "parallel_1_vs_parallel_2": {
+      "seeds_with_different_scores": 10,
+      "seeds_with_different_calibrated_decisions": 2,
+      "max_absolute_score_difference": 5.551115123125783e-16
+    },
+    "serial_1_vs_serial_2": {
+      "seeds_with_different_scores": 0,
+      "seeds_with_different_calibrated_decisions": 0,
+      "max_absolute_score_difference": 0.0
+    },
+    "parallel_1_vs_serial_1": {
+      "seeds_with_different_scores": 10,
+      "seeds_with_different_calibrated_decisions": 1,
+      "max_absolute_score_difference": 5.551115123125783e-16
+    }
+  },
+  "original_calibration_comparisons": {
+    "parallel_1": {
+      "rows_compared": 20,
+      "exact_count_matches": 18,
+      "average_precision_within_original_tolerance": 18,
+      "roc_auc_within_original_tolerance": 18
+    },
+    "parallel_2": {
+      "rows_compared": 20,
+      "exact_count_matches": 20,
+      "average_precision_within_original_tolerance": 18,
+      "roc_auc_within_original_tolerance": 18
+    },
+    "serial_1": {
+      "rows_compared": 20,
+      "exact_count_matches": 19,
+      "average_precision_within_original_tolerance": 20,
+      "roc_auc_within_original_tolerance": 20
+    },
+    "serial_2": {
+      "rows_compared": 20,
+      "exact_count_matches": 19,
+      "average_precision_within_original_tolerance": 20,
+      "roc_auc_within_original_tolerance": 20
+    }
+  },
+  "interpretation": "Thread-count sensitivity is measured on same fitted objects; no mode or threshold selected, no Phase 11 replay gate passed by this diagnostic."
+}

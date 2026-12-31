@@ -1,0 +1,32 @@
+{
+  "initial": {
+    "code_sha256": "9146b4476cab8114d40d3fddbaf3bb9a88626111338c539bfb45862596449608",
+    "protocol_sha256": "d519e60f326306dbe4cc99e05803e591664a549cb0f61c49350221a967f27852",
+    "pin_sha256": "11720e280143b0b8c6e0411f9eb55a2f364a61795ede82206a7d649aa8861044"
+  },
+  "evaluation_manifest_sha256": "4fb9ea6f5348b825042cc73751985d9e95ed1e8b7d24653a09bd5e1dd3d7e5ef",
+  "evaluation_primary_sha256": "bb86ee9428d9d5c8840923bf77b37b48ec6b283f93f0481df5b7570bd57bf061",
+  "evaluation_freeze_sha256": "11a066bfc091115a4e58acb258ad3952346f76906f03de6a19cd156e47b98c08",
+  "evaluation_output_sha256": {
+    "bootstrap_intervals.csv": "23ecf4ddf37aa3af3c2a91f77cadb1f5651071fd636d73bf6ab44dae68d48ad9",
+    "calibration_metrics.csv": "d8c64df357ef21b068d14172c4ac06fc934f3d9bfe25570fc4c331e9fc690486",
+    "comparison.png": "d9c6b76e194d0bb56dc6fa149b12d46e6d92a133487decae027573660dfe2eb3",
+    "external_metrics.csv": "5eeb6502b0c93213889eea8521225f1004e866d007318544ce202582cdd68033",
+    "freeze_before_external.json": "11a066bfc091115a4e58acb258ad3952346f76906f03de6a19cd156e47b98c08",
+    "paired_differences.csv": "1541ba8c7172362c973a4643a00c5dfd95590c5a37b56c0dbb492fef0ec0a3f8",
+    "primary_result.json": "bb86ee9428d9d5c8840923bf77b37b48ec6b283f93f0481df5b7570bd57bf061"
+  },
+  "external_audit_sha256": "b7323dfac3e58686b9d2e39f8298af0fa79032677708fc302692e9566424d851",
+  "external_audit_manifest_sha256": "485cdf47db3f6d66de00df94b6f37855da55748cb0d8e40b87e155b349055d49",
+  "phase12a_screen_manifest_sha256": "b825751132fb8ff0b9e1e142b026d670625438d4e7d7a90354160e97fd6d22c5",
+  "addendum_sha256": "daf912f3721dba5328fdfadcb74473962ad15be83d680b18aee7309ecbaf3665",
+  "external_cohort_membership_sha256": "227f0b8e4dd89e221c450d1dedb34851e1c1385eeec8ce3803a6e331fd92d5ea",
+  "prior_evaluation_pin": {
+    "code_sha256": "45d81b9e3a6b5edc453700b6da86f7edd6f306ae4a656535e0d79d7ce15701c8",
+    "protocol_sha256": "7bb79708ab9e1805f6ac58a7fa2d873135f10abd3f823e5b5597d5a6fba0a6b2",
+    "pin_sha256": "2e1732b843359c68766f214415d6b94e08a9a996aa3d6cebfb796ceeacfef728"
+  },
+  "phase13_aggregate_only": true,
+  "raw_source_replay": false,
+  "independent_peer_review": false
+}

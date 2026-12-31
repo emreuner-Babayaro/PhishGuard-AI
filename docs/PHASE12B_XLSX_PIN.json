@@ -1,0 +1,30 @@
+{
+  "phase": "12B-xlsx",
+  "code_sha256": "abe605c89b29850cbfd435e7092d31bc8a5867417d531ac1f66394f0e858e0f7",
+  "protocol_sha256": "9dfa1f3359ecee0c295b7b758b4225b29f0d0cd1b1c814ffe3cf676f5cdb3a12",
+  "inspection_sha256": "7cf499d765d8953a152c2d7bf7fa1e9dbff7018edf402d5c3d007f86da42b549",
+  "archive_sha256": "b7984b813b085395413025f00b78347595275012dfd012efbed4c474d41ff2dc",
+  "prep_snapshot": {
+    "code_sha256": "da2708684aec25ad74bf5382737e332aaecb03470d6657790546c012bbb53684",
+    "protocol_sha256": "50bc070ef2daeb3f8bed53858b200cfecddbb9536b637bbcd3a59f4e710f8637",
+    "pin_sha256": "8f62685af81990e9060cdd0e61b75faa4dacd04d5805b69cbf26e891365773b1"
+  },
+  "members": [
+    {
+      "member_index": 7074,
+      "extension": ".xlsx",
+      "uncompressed_bytes": 4661126,
+      "compressed_bytes": 4455933,
+      "crc32": "30aff20a",
+      "header_status": "format_requires_separate_review"
+    },
+    {
+      "member_index": 7075,
+      "extension": ".xlsx",
+      "uncompressed_bytes": 6565830,
+      "compressed_bytes": 6081405,
+      "crc32": "b411ed17",
+      "header_status": "format_requires_separate_review"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+period,policy,seeds,seeds_meeting_cap
+early_test,fixed_0_5,10,0
+late_test,fixed_0_5,10,0
+early_test,calibrated_cap,10,0
+late_test,calibrated_cap,10,0

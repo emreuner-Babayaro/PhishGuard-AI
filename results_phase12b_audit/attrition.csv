@@ -1,0 +1,6 @@
+stage,rows,benign_rows,phishing_rows,removed_benign,removed_phishing
+raw,60000,28359,31641,0,0
+valid,59998,28359,31639,0,2
+nonconflicting,59991,28355,31636,4,3
+deduplicated,56692,25459,31233,2896,403
+primary_test,17393,13466,3927,11993,27306

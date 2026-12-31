@@ -1,0 +1,303 @@
+{
+  "phase": "9.1-prep",
+  "scope": "retrospective single-corpus chronological study; not official benchmark",
+  "amendment_reason": "original March-April calibration contained zero benign rows; October 2024 has both classes before either future test",
+  "original_audit_sha256": "9c64c14153983db4e7076d95460070c40ab4e2fae755fd570ed77784bb777be9",
+  "original_outputs_verified": {
+    "cohorts.csv": "6c3c67abf8381528ee282a67022590d5444af839d55c62594df76637b99e7f2b",
+    "monthly_raw.csv": "89bad0ab13bf7ec45ed3ea2cf41451f45a2ac30c73afd22ffcb60859fa217515",
+    "monthly_retained.csv": "e15811aeadc3391e48285b6d10d1b12d4ed00cd63716fc86ec129b6191e61eff",
+    "overlap.csv": "edeb5894fab667540a1ae42b54586ca43002797ff2beba8cf340db46f74be44f",
+    "structure_shares.csv": "34091befb7c2d7f5224d8e642735b1399c0bee126341cc019bcd58c2b72cd4b4"
+  },
+  "original_audit_reproduced": true,
+  "test_cohorts_unchanged": true,
+  "release": {
+    "repo": "phreshphish/phreshphish",
+    "tag": "v1.0.1",
+    "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+    "source_counts": {
+      "train": {
+        "benign": 276729,
+        "phish": 221526
+      },
+      "test": {
+        "benign": 91260,
+        "phish": 76800
+      }
+    },
+    "download_manifest_sha256": "76470d9099cbfdcb294cf2cf721e3fff74047f2a37dc32709496a22ea45018aa",
+    "metadata_sha256": "91829a54aa0a5cc20532927a59e0f2516a4ac90dad9ea101d843ce6f1e88eeb0"
+  },
+  "previous": {
+    "manifest_sha256": "da8879a881b83fbd27936f887ebcc74612f867e34f3c6bcaf587dd0a8a42f55b",
+    "outputs_verified": {
+      "bootstrap_intervals.csv": "f46d3985d70b0ba2653c83d36d5c930a82354441e4522d54bb6dff2bd93fe329",
+      "comparison.png": "5e0c98f7b6ebd9b38d3169cb7e2fbb14458cdf4aa32c27934218c7107d882632",
+      "domain_summary.csv": "3cc40060b431ff2293316ce07923217c8c215820e24fefc0cb861eda33668ebb",
+      "paired_contrasts.csv": "c4bdfe3ca6eca3f9aa34b2255417332604cea33584c25a3cac06d58ce21d0f4c",
+      "prevalence_scenarios.csv": "db2bd2d778ff8ec277faecba34b61a3e05b93d62c526dbd59456aa2fa199a257",
+      "primary_result.json": "6b52a036ed2dd1b94646e3af1b21855232e297931b97c68b6e9ef573d096435b",
+      "replay_metrics.csv": "9cdb015a3160e3fff251834e143a318c148ab03488b45d52cdddac2827623368"
+    },
+    "original_plot_verified": true
+  },
+  "python": "3.12.10",
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "tldextract": "5.4.0"
+  },
+  "protocol_sha256": "8b1b66fe0ba1d745417ef0156ce7d0de9f21e674e0e62525395091b22a78ea59",
+  "audit_code_sha256": "7a6155e2621977abe82f5351ea947a37fa5f542521161c4e0d0caf6a869b0e34",
+  "original_audit_code_sha256": "20ff0239a519979abddf7ffb3f963ae65a1fd68c58b464efdd6077ce224916a3",
+  "original_protocol_sha256": "c8ba2913ac893ceccb4576cd1aa808cec6f5549cdfb17af4498778cf5b9ca529",
+  "download_code_sha256": "76655155e6044060cdcafa68ec78ba969d52b03e899a071fc71c64c9bc77037b",
+  "prior_code_sha256": {
+    "phase3.py": "bfe71d030fd14b11e5415ed06c0f32a764a5b525dba84bcb39bc83aea295c0db",
+    "phase3_features.py": "c5f941d56308708fbb2b8379de4b6646ce1a3b8caaaf59f93f2266405b240ae8",
+    "features.py": "e79cc8da4deea028b790c5da553b1c6dd55211d85c6a2b8d1c6ab7a1e9ffcab0",
+    "data.py": "d57bf485b6c9dfadca9b1df5daaa2967b2bbaf355e007615a99dd38f8c47e18f",
+    "experiment.py": "14c9caca315972d5e7701db68b366e4aab1efb7691711fa7b58fdfb613c935c3",
+    "phishstorm.py": "f4b0dc84124841a91543fefdc7212ed688f7e53eb9ef7ede031c0bceb0313c72",
+    "phishstorm_input.py": "0a755ac2e33f6715d35e02d5a66e1dc08980594d3e8fe3fa85aa32482bd0c2ca",
+    "phase3b.py": "8b822a35d117086d2b7e98914e6fd10c929936c3b1220f6be77ed88b68b76046"
+  },
+  "windows": [
+    [
+      "fit",
+      "2024-07-01",
+      "2024-10-01"
+    ],
+    [
+      "calibration",
+      "2024-10-01",
+      "2024-11-01"
+    ],
+    [
+      "early_test",
+      "2025-05-01",
+      "2025-09-01"
+    ],
+    [
+      "late_test",
+      "2025-09-01",
+      "2026-01-01"
+    ]
+  ],
+  "gap": {
+    "start_inclusive": "2024-11-01",
+    "end_exclusive": "2025-05-01",
+    "raw_rows": 64259,
+    "valid_rows": 64259,
+    "valid_benign_rows": 0,
+    "valid_phishing_rows": 64259,
+    "use": "exclusion reference only; not fit, calibration, or test"
+  },
+  "cleaning": {
+    "raw_rows": 666315,
+    "invalid_date_rows": 0,
+    "outside_documented_window_rows": 0,
+    "invalid_url_rows": 5745,
+    "date_min": "2024-07-02",
+    "date_max": "2025-12-16",
+    "duplicate_sample_id_rows": 0
+  },
+  "cohorts": [
+    {
+      "role": "fit",
+      "start_inclusive": "2024-07-01",
+      "end_exclusive": "2024-10-01",
+      "valid_input_rows": 255336,
+      "development_overlap_rows_removed": 0,
+      "earlier_test_key_rows_removed_additional": 0,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 4444,
+      "ordered_row_index_sha256": "fab9da30f488a64d6831095ed79608787f0db8a6df2cccc49725b3465f5e8ac7",
+      "rows": 250892,
+      "domains": 103071,
+      "benign_rows": 157908,
+      "benign_domains": 63727,
+      "benign_largest_domain_share": 0.0394090229754034,
+      "phishing_rows": 92984,
+      "phishing_domains": 39470,
+      "phishing_largest_domain_share": 0.1757184031661361,
+      "eligible": true
+    },
+    {
+      "role": "calibration",
+      "start_inclusive": "2024-10-01",
+      "end_exclusive": "2024-11-01",
+      "valid_input_rows": 38843,
+      "development_overlap_rows_removed": 15976,
+      "earlier_test_key_rows_removed_additional": 0,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 2326,
+      "ordered_row_index_sha256": "250bac418d25a3b68abd93017b5537ae206fd6209e571b3fca0577828493870e",
+      "rows": 20541,
+      "domains": 15179,
+      "benign_rows": 4769,
+      "benign_domains": 4704,
+      "benign_largest_domain_share": 0.000838750262109457,
+      "phishing_rows": 15772,
+      "phishing_domains": 10475,
+      "phishing_largest_domain_share": 0.006086735987826528,
+      "eligible": true
+    },
+    {
+      "role": "early_test",
+      "start_inclusive": "2025-05-01",
+      "end_exclusive": "2025-09-01",
+      "valid_input_rows": 123625,
+      "development_overlap_rows_removed": 66878,
+      "earlier_test_key_rows_removed_additional": 0,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 1390,
+      "ordered_row_index_sha256": "4b84e8ab6ac3902eb69eefd90adefe442700f784fec0cb0504119d0d6490e64c",
+      "rows": 55357,
+      "domains": 41577,
+      "benign_rows": 27156,
+      "benign_domains": 25192,
+      "benign_largest_domain_share": 0.0004418912947414936,
+      "phishing_rows": 28201,
+      "phishing_domains": 16401,
+      "phishing_largest_domain_share": 0.01904187794759051,
+      "eligible": true
+    },
+    {
+      "role": "late_test",
+      "start_inclusive": "2025-09-01",
+      "end_exclusive": "2026-01-01",
+      "valid_input_rows": 178507,
+      "development_overlap_rows_removed": 81573,
+      "earlier_test_key_rows_removed_additional": 21,
+      "conflicting_label_rows_removed": 0,
+      "duplicate_rows_removed": 1866,
+      "ordered_row_index_sha256": "1ae0f8052b0cf0fd7bcbc55a56a5f6523ec820d53004165c70816958542469c2",
+      "rows": 95047,
+      "domains": 67907,
+      "benign_rows": 35365,
+      "benign_domains": 31750,
+      "benign_largest_domain_share": 0.0005938074367312315,
+      "phishing_rows": 59682,
+      "phishing_domains": 36185,
+      "phishing_largest_domain_share": 0.005713615495459267,
+      "eligible": true
+    }
+  ],
+  "overlap": [
+    {
+      "role": "fit",
+      "domain_overlap_rows": 0,
+      "key_overlap_rows": 0,
+      "loose_key_overlap_rows": 0,
+      "sample_overlap_rows": 0,
+      "any_development_overlap_rows": 0,
+      "early_test_key_overlap_rows": 0
+    },
+    {
+      "role": "calibration",
+      "domain_overlap_rows": 15976,
+      "key_overlap_rows": 0,
+      "loose_key_overlap_rows": 64,
+      "sample_overlap_rows": 0,
+      "any_development_overlap_rows": 15976,
+      "early_test_key_overlap_rows": 0
+    },
+    {
+      "role": "early_test",
+      "domain_overlap_rows": 66878,
+      "key_overlap_rows": 0,
+      "loose_key_overlap_rows": 42,
+      "sample_overlap_rows": 0,
+      "any_development_overlap_rows": 66878,
+      "early_test_key_overlap_rows": 0
+    },
+    {
+      "role": "late_test",
+      "domain_overlap_rows": 81573,
+      "key_overlap_rows": 0,
+      "loose_key_overlap_rows": 12,
+      "sample_overlap_rows": 0,
+      "any_development_overlap_rows": 81573,
+      "early_test_key_overlap_rows": 21
+    }
+  ],
+  "structure_shares": [
+    {
+      "role": "fit",
+      "class": "legitimate",
+      "https": 0.9933315601489475,
+      "www": 0.5738721280745751,
+      "has_path": 0.9281480355650126
+    },
+    {
+      "role": "fit",
+      "class": "phishing",
+      "https": 0.9145444377527316,
+      "www": 0.018368751613180762,
+      "has_path": 0.6061365396197195
+    },
+    {
+      "role": "calibration",
+      "class": "legitimate",
+      "https": 0.9851121828475572,
+      "www": 0.5984483120150975,
+      "has_path": 0.8305724470538897
+    },
+    {
+      "role": "calibration",
+      "class": "phishing",
+      "https": 0.8009764138980472,
+      "www": 0.024410347451179305,
+      "has_path": 0.4192873446614253
+    },
+    {
+      "role": "early_test",
+      "class": "legitimate",
+      "https": 0.9875165709235528,
+      "www": 0.5586610693769333,
+      "has_path": 0.8242745617911327
+    },
+    {
+      "role": "early_test",
+      "class": "phishing",
+      "https": 0.804652317293713,
+      "www": 0.10776213609446474,
+      "has_path": 0.5645899081592851
+    },
+    {
+      "role": "late_test",
+      "class": "legitimate",
+      "https": 0.9891418068712003,
+      "www": 0.5242754135444648,
+      "has_path": 0.8041283755125124
+    },
+    {
+      "role": "late_test",
+      "class": "phishing",
+      "https": 0.8281391374283703,
+      "www": 0.18427666633155726,
+      "has_path": 0.44814181830367616
+    }
+  ],
+  "test_exclusion_reference": "all valid pre-May-2025 rows, including unused gap, exactly as Phase 9.0",
+  "early_late_shared_domain_count": 3136,
+  "minimum_rows_and_domains_per_class": 100,
+  "primary_representation": "host_lexical",
+  "target_fpr": 0.05,
+  "original_train_test_roles_preserved_as_audit_metadata_only": true,
+  "eligible": true,
+  "training_run": false,
+  "predictions_run": false,
+  "embedded_urls_visited": false,
+  "output_sha256": {
+    "cohorts.csv": "c6e4df3f0633a470839666c4730e45e4894a1b8305932637b3cd210d86d3e1ed",
+    "gap.csv": "4fd46955eacbf91037a2bd7532eaef9f1700dfe4fa54657af63f2bcbfa2dab92",
+    "monthly_raw.csv": "89bad0ab13bf7ec45ed3ea2cf41451f45a2ac30c73afd22ffcb60859fa217515",
+    "monthly_retained.csv": "bad3408bfbf510f21e4802fbc7ac0d617f88a8cd91d43465497dbb5d797c1c7a",
+    "overlap.csv": "ff13a424a39922bd98d87e690649749368801cf918257aa154c353234c9491bd",
+    "structure_shares.csv": "5cd9dedc84506308246f79ddf1e9b9627cde6f5313972aa031e265b490446b80"
+  }
+}
