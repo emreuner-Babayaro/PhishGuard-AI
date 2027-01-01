@@ -6,6 +6,22 @@ Repository: https://github.com/emreuner-Babayaro/PhishGuard-AI
 
 This unpacked repository is a convenience copy of the original v14.0 archive. Preserve the original ZIP unchanged as the fixed historical research artifact.
 
+## Archived release and citation
+
+The original, unchanged v14.0 research archive was published on Zenodo on January 1, 2027.
+
+- **Version-specific DOI:** [10.5281/zenodo.25854483](https://doi.org/10.5281/zenodo.25854483)
+- **All-versions DOI:** [10.5281/zenodo.25854482](https://doi.org/10.5281/zenodo.25854482)
+- **Archived file:** `PhishGuard-AI-GitHub-v14.0.zip`
+- **SHA-256:** `8e8d5ca427e32f4df0815731812c7f9ef677018fa2f8aac3097386663333fa6b`
+- **Zenodo-listed MD5:** `5125eedadd78d83ff970229383e534ee` (matches the local archive)
+
+Recommended APA 7 citation:
+
+Uner, E. (2027). *PhishGuard AI: Cross-dataset reliability of offline phishing URL classifiers* (Version 14.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25854483
+
+Cite the version-specific DOI for results from this fixed archive. The repository's root citation file reflects the Zenodo publication metadata. The frozen ZIP and its internal metadata have not been modified. The Zenodo archive uses a mixed-rights statement; the MIT software license applies within the scope described below for the current GitHub repository, not to the historical archive as a whole. The deposit is not a peer-reviewed publication or independent replication.
+
 **Do offline phishing URL classifiers generalize across datasets while controlling false alarms?** This project investigates benchmark shortcuts, domain overlap, chronological separation, source-only threshold selection, and repeated errors. It is an independent research prototype, not a production security product or a peer-reviewed publication.
 
 ## Main result

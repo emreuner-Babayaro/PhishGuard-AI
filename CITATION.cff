@@ -1,9 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite this research software artifact and the original data sources. This is not a peer-reviewed publication."
+message: "Please cite the version-specific Zenodo research software artifact and the original data sources. This is not a peer-reviewed publication."
 title: "PhishGuard AI: Cross-dataset reliability of offline phishing URL classifiers"
 type: software
 authors:
-  - family-names: Üner
+  - family-names: Uner
     given-names: Emre
 version: "14.0"
-date-released: 2026-12-30
+date-released: 2027-01-01
+doi: 10.5281/zenodo.25854483
+url: "https://zenodo.org/records/25854483"
+repository-code: "https://github.com/emreuner-Babayaro/PhishGuard-AI"
